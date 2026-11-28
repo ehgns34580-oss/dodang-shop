@@ -9793,9 +9793,9 @@
      "brand": "미즈노",
      "name": "(공용) 웨이브 프로페시 LS - 블랙:블랙 / D1GA333701",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20240205/3845389/3845389_17071030830048_500.jpg",
-     "price": 272680,
+     "price": 206460,
      "normal_price": 279000,
-     "discount": 2,
+     "discount": 26,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/3845389?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XrrL0zvls"
     },
@@ -14276,17 +14276,6 @@
      "link": "https://www.musinsa.com/products/7023623?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XKAP8UU14"
     },
     {
-     "goods_no": "7033295",
-     "brand": "쿠어",
-     "name": "소프트 브러쉬드 멀티핀 스트라이프 티셔츠 (차콜)",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260810/7033295/7033295_17863292416888_500.jpg",
-     "price": 76500,
-     "normal_price": 85000,
-     "discount": 10,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/7033295?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XKJ3APCR2"
-    },
-    {
      "goods_no": "7033361",
      "brand": "쿠어",
      "name": "레귤러핏 와플 롱 슬리브 (멜란지그레이)",
@@ -14296,6 +14285,17 @@
      "discount": 10,
      "sold_out": true,
      "link": "https://www.musinsa.com/products/7033361?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XGVHNY24A"
+    },
+    {
+     "goods_no": "7033295",
+     "brand": "쿠어",
+     "name": "소프트 브러쉬드 멀티핀 스트라이프 티셔츠 (차콜)",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260810/7033295/7033295_17863292416888_500.jpg",
+     "price": 76500,
+     "normal_price": 85000,
+     "discount": 10,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/7033295?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XKJ3APCR2"
     }
    ]
   },
