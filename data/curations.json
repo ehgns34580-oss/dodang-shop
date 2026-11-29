@@ -6725,17 +6725,6 @@
      "link": "https://www.musinsa.com/products/7261205?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XT1793UB3"
     },
     {
-     "goods_no": "7325399",
-     "brand": "닥터마틴",
-     "name": "리더 - 다크 브라운 크레이지 호스 / 27103207",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260914/7325399/7325399_17917726845795_500.jpg",
-     "price": 179000,
-     "normal_price": 179000,
-     "discount": 0,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/7325399?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XRF7F4QEP"
-    },
-    {
      "goods_no": "7460361",
      "brand": "온루",
      "name": "[ONRU x kinchi x 스토커즈] DUAL/WKRS - 808",
@@ -6866,6 +6855,17 @@
      "discount": 0,
      "sold_out": true,
      "link": "https://www.musinsa.com/products/5331556?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XDA4EG07Y"
+    },
+    {
+     "goods_no": "7325399",
+     "brand": "닥터마틴",
+     "name": "리더 - 다크 브라운 크레이지 호스 / 27103207",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260914/7325399/7325399_17917726845795_500.jpg",
+     "price": 170050,
+     "normal_price": 179000,
+     "discount": 5,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/7325399?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XRF7F4QEP"
     }
    ]
   },
