@@ -793,17 +793,6 @@
      "link": "https://www.musinsa.com/products/3489530?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XNQAIBZIE"
     },
     {
-     "goods_no": "3419092",
-     "brand": "모드나인",
-     "name": "Time Paradox - MOD1",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20230721/3419092/3419092_16899138652821_500.jpg",
-     "price": 81000,
-     "normal_price": 135000,
-     "discount": 40,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/3419092?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XUUQNFPSV"
-    },
-    {
      "goods_no": "5358816",
      "brand": "드로우핏",
      "name": "[서강준 PICK] 유주얼 세미 와이드 데님 팬츠 [RAW BLACK]",
@@ -846,6 +835,17 @@
      "discount": 50,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/3495026?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=X7SYEBG39"
+    },
+    {
+     "goods_no": "3419092",
+     "brand": "모드나인",
+     "name": "Time Paradox - MOD1",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20230721/3419092/3419092_16899138652821_500.jpg",
+     "price": 81000,
+     "normal_price": 135000,
+     "discount": 40,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/3419092?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XUUQNFPSV"
     }
    ]
   },
@@ -7059,7 +7059,7 @@
      "price": 44890,
      "normal_price": 49900,
      "discount": 10,
-     "sold_out": false,
+     "sold_out": true,
      "link": "https://www.musinsa.com/products/3352487?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XN4QAHHE4"
     }
    ]
