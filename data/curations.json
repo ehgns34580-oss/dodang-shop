@@ -6692,17 +6692,6 @@
      "link": "https://www.musinsa.com/products/5437442?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XESnF1bKj"
     },
     {
-     "goods_no": "5331557",
-     "brand": "어그",
-     "name": "[MEN] 타즈먼 II - 체스넛 / 1174671-CHE",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250818/5331557/5331557_17574083006233_500.jpg",
-     "price": 198000,
-     "normal_price": 198000,
-     "discount": 0,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/5331557?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XM2D8WBRO"
-    },
-    {
      "goods_no": "5334822",
      "brand": "어그",
      "name": "[MEN] 타즈먼 II - 더스티드 코코아 / 1174671-DDCC",
@@ -6888,6 +6877,17 @@
      "discount": 0,
      "sold_out": true,
      "link": "https://www.musinsa.com/products/5331556?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XDA4EG07Y"
+    },
+    {
+     "goods_no": "5331557",
+     "brand": "어그",
+     "name": "[MEN] 타즈먼 II - 체스넛 / 1174671-CHE",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250818/5331557/5331557_17574083006233_500.jpg",
+     "price": 198000,
+     "normal_price": 198000,
+     "discount": 0,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/5331557?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XM2D8WBRO"
     },
     {
      "goods_no": "7325399",
