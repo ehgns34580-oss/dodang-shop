@@ -2,7 +2,7 @@
  "name": "무진장 26 겨울 블랙프라이데이",
  "url": "https://www.musinsa.com/campaign/mujinjangsale/teasing",
  "period": "",
- "fetched": "2026-11-29T13:11+00:00",
+ "fetched": "2026-11-29T15:58+00:00",
  "coupons": [],
  "brand_days": [
   {
@@ -20,10 +20,22 @@
        "image": "https://image.msscdn.net/thumbnails/ocmp/contents/content/file_1794993532302_ceb3592c112e.jpg"
       },
       {
-       "name": "무진장에서 주목받는 아이템",
-       "desc": "상의 & 하의 실시간 랭킹",
+       "name": "킥스 & 아우터 실시간 랭킹",
+       "desc": "지금 많이 찾는 인기 아이템",
+       "label": "",
+       "image": "https://image.msscdn.net/thumbnails/ocmp/contents/content/file_1795500892544_ee08655aff81.jpg"
+      },
+      {
+       "name": "상의 & 하의 실시간 랭킹",
+       "desc": "무진장에서 주목받는 아이템",
        "label": "",
        "image": "https://image.msscdn.net/thumbnails/ocmp/contents/content/file_1795759132015_7533a79542e9.jpg"
+      },
+      {
+       "name": "장벽 보습부터 수분 광채까지",
+       "desc": "겨울철 주목할 뷰티 아이템",
+       "label": "",
+       "image": "https://image.msscdn.net/thumbnails/ocmp/contents/content/file_1795961819715_a542a39f55a0.jpg"
       }
      ]
     }
@@ -32,6 +44,13 @@
  ],
  "lives": [],
  "benefits": [
+  {
+   "start": "2026-11-30T00:00:00+09:00",
+   "end": "2026-12-02T00:00:00+09:00",
+   "title": "나를 위한 무배당발, 무탠다드데이 상품 제안",
+   "sub": "",
+   "tag": "데이"
+  },
   {
    "start": "2026-11-23T19:00:00+09:00",
    "end": "2026-12-03T00:00:00+09:00",
@@ -80,13 +99,6 @@
    "title": "기간 한정 득템 찬스",
    "sub": "",
    "tag": "득템 추천"
-  },
-  {
-   "start": "2026-11-23T19:00:00+09:00",
-   "end": "2026-11-30T00:00:00+09:00",
-   "title": "무진장 데이 추천 상품",
-   "sub": "",
-   "tag": "데이 추천"
   },
   {
    "start": "2026-11-22T19:00:00+09:00",
