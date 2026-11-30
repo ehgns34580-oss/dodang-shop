@@ -2,7 +2,7 @@
  "name": "무진장 26 겨울 블랙프라이데이",
  "url": "https://www.musinsa.com/campaign/mujinjangsale/teasing",
  "period": "",
- "fetched": "2026-11-30T04:31+00:00",
+ "fetched": "2026-11-30T07:47+00:00",
  "coupons": [],
  "brand_days": [
   {
@@ -20,22 +20,22 @@
        "image": "https://image.msscdn.net/thumbnails/ocmp/contents/content/file_1794993532302_ceb3592c112e.jpg"
       },
       {
-       "name": "킥스 & 아우터 실시간 랭킹",
-       "desc": "지금 많이 찾는 인기 아이템",
-       "label": "",
-       "image": "https://image.msscdn.net/thumbnails/ocmp/contents/content/file_1795500892544_ee08655aff81.jpg"
-      },
-      {
-       "name": "상의 & 하의 실시간 랭킹",
-       "desc": "무진장에서 주목받는 아이템",
-       "label": "",
-       "image": "https://image.msscdn.net/thumbnails/ocmp/contents/content/file_1795759132015_7533a79542e9.jpg"
-      },
-      {
        "name": "장벽 보습부터 수분 광채까지",
        "desc": "겨울철 주목할 뷰티 아이템",
        "label": "",
        "image": "https://image.msscdn.net/thumbnails/ocmp/contents/content/file_1795961819715_a542a39f55a0.jpg"
+      },
+      {
+       "name": "빠르게 받아보는",
+       "desc": "무배당발 아이템 모음",
+       "label": "",
+       "image": "https://image.msscdn.net/thumbnails/ocmp/contents/content/file_1796021578417_4c442df06914.jpg"
+      },
+      {
+       "name": "지금 많이 담는 뷰티 & 잡화",
+       "desc": "무진장 실시간 인기 순위",
+       "label": "",
+       "image": "https://image.msscdn.net/thumbnails/ocmp/contents/content/file_1796021552702_8bbbb6c5dd11.jpg"
       }
      ]
     }
