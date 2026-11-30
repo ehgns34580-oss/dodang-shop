@@ -1952,17 +1952,6 @@
      "link": "https://www.musinsa.com/products/3405537?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XACOC5217"
     },
     {
-     "goods_no": "4475734",
-     "brand": "엘무드",
-     "name": "발렌티누스 더블 코트 그레이 스트라이프",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20240930/4475734/4475734_17951679845068_500.jpg",
-     "price": 351900,
-     "normal_price": 460000,
-     "discount": 24,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/4475734?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XVZJWHA9O"
-    },
-    {
      "goods_no": "4512999",
      "brand": "엘무드",
      "name": "그레이웨일 더블 코트 펠트로 블랙",
@@ -2005,6 +1994,17 @@
      "discount": 24,
      "sold_out": true,
      "link": "https://www.musinsa.com/products/4475733?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XP8JRDR9P"
+    },
+    {
+     "goods_no": "4475734",
+     "brand": "엘무드",
+     "name": "발렌티누스 더블 코트 그레이 스트라이프",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20240930/4475734/4475734_17951679845068_500.jpg",
+     "price": 351900,
+     "normal_price": 460000,
+     "discount": 24,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/4475734?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XVZJWHA9O"
     }
    ]
   },
@@ -7126,17 +7126,6 @@
      "link": "https://www.musinsa.com/products/7360112?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XQM1WCRHQ"
     },
     {
-     "goods_no": "7359351",
-     "brand": "마지언타이틀",
-     "name": "Sortie Bag / Suede Brown",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260917/7359351/7359351_17896372995267_500.jpg",
-     "price": 154730,
-     "normal_price": 209000,
-     "discount": 26,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/7359351?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XR2M0XP4C"
-    },
-    {
      "goods_no": "5385028",
      "brand": "드로우핏",
      "name": "밴스 레더 크로스 토트백 [BLACK]",
@@ -7289,6 +7278,17 @@
      "discount": 19,
      "sold_out": true,
      "link": "https://www.musinsa.com/products/7140044?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=X5JYQ8QYA"
+    },
+    {
+     "goods_no": "7359351",
+     "brand": "마지언타이틀",
+     "name": "Sortie Bag / Suede Brown",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260917/7359351/7359351_17896372995267_500.jpg",
+     "price": 154730,
+     "normal_price": 209000,
+     "discount": 26,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/7359351?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XR2M0XP4C"
     },
     {
      "goods_no": "3426541",
@@ -7670,17 +7670,6 @@
      "link": "https://www.musinsa.com/products/5717317?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XsBmMXixB"
     },
     {
-     "goods_no": "7624342",
-     "brand": "노스페이스",
-     "name": "NS85S31A 눕시 뮬 BLACK",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20261027/7624342/7624342_17942756946801_500.jpg",
-     "price": 67640,
-     "normal_price": 89000,
-     "discount": 24,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/7624342?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=X7P1IH0CQ"
-    },
-    {
      "goods_no": "2098325",
      "brand": "드로우핏",
      "name": "[서강준 PICK] 프리미어 퓨어 캐시미어 발마칸 코트 [BLACK]",
@@ -7888,6 +7877,17 @@
      "discount": 42,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/7341134?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=X2T07MQSQ"
+    },
+    {
+     "goods_no": "7624342",
+     "brand": "노스페이스",
+     "name": "NS85S31A 눕시 뮬 BLACK",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20261027/7624342/7624342_17942756946801_500.jpg",
+     "price": 67640,
+     "normal_price": 89000,
+     "discount": 24,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/7624342?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=X7P1IH0CQ"
     },
     {
      "goods_no": "7249959",
@@ -9642,9 +9642,9 @@
      "brand": "노이어",
      "name": "디스트로이드 플레어 데님 팬츠 (라이트블루)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20240527/4157065/4157065_17169679084186_500.jpg",
-     "price": 73080,
+     "price": 71600,
      "normal_price": 125000,
-     "discount": 42,
+     "discount": 43,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/4157065?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XG8nlgoDu"
     },
@@ -9848,9 +9848,9 @@
      "brand": "미즈노",
      "name": "(공용) 웨이브 프로페시 LS - 블랙:블랙 / D1GA333701",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20240205/3845389/3845389_17071030830048_500.jpg",
-     "price": 231830,
+     "price": 198350,
      "normal_price": 279000,
-     "discount": 17,
+     "discount": 29,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/3845389?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XrrL0zvls"
     },
@@ -14302,9 +14302,9 @@
      "brand": "노이어",
      "name": "디스트로이드 플레어 데님 팬츠 (라이트블루)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20240527/4157065/4157065_17169679084186_500.jpg",
-     "price": 73080,
+     "price": 71600,
      "normal_price": 125000,
-     "discount": 42,
+     "discount": 43,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/4157065?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XG8nlgoDu"
     },
