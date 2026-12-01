@@ -1191,5 +1191,13 @@
   "texts": 1
  },
  "zkvqYQzQOmA": {},
- "gblxs1wLBCE": {}
+ "gblxs1wLBCE": {},
+ "1-jjTcZE1Co": {
+  "frame": "oar2",
+  "image": "https://i.ytimg.com/vi/1-jjTcZE1Co/oar2.jpg",
+  "score": 0.624,
+  "mask_ratio": 0.048,
+  "clean_v": 2,
+  "texts": 1
+ }
 }
