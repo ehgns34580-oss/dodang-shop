@@ -6703,17 +6703,6 @@
      "link": "https://www.musinsa.com/products/5437442?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XESnF1bKj"
     },
     {
-     "goods_no": "5331556",
-     "brand": "어그",
-     "name": "[MEN] 타즈먼 II - 블랙 / 1174671-BLK",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250818/5331556/5331556_17574082744902_500.jpg",
-     "price": 198000,
-     "normal_price": 198000,
-     "discount": 0,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/5331556?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XDA4EG07Y"
-    },
-    {
      "goods_no": "5334822",
      "brand": "어그",
      "name": "[MEN] 타즈먼 II - 더스티드 코코아 / 1174671-DDCC",
@@ -6767,17 +6756,6 @@
      "discount": 10,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/7261205?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XT1793UB3"
-    },
-    {
-     "goods_no": "7325399",
-     "brand": "닥터마틴",
-     "name": "리더 - 다크 브라운 크레이지 호스 / 27103207",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260914/7325399/7325399_17917726845795_500.jpg",
-     "price": 170050,
-     "normal_price": 179000,
-     "discount": 5,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/7325399?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XRF7F4QEP"
     },
     {
      "goods_no": "7460361",
@@ -6901,6 +6879,17 @@
      "link": "https://www.musinsa.com/products/5437440?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=X1A66YK8R"
     },
     {
+     "goods_no": "5331556",
+     "brand": "어그",
+     "name": "[MEN] 타즈먼 II - 블랙 / 1174671-BLK",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250818/5331556/5331556_17574082744902_500.jpg",
+     "price": 198000,
+     "normal_price": 198000,
+     "discount": 0,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/5331556?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XDA4EG07Y"
+    },
+    {
      "goods_no": "5331557",
      "brand": "어그",
      "name": "[MEN] 타즈먼 II - 체스넛 / 1174671-CHE",
@@ -6910,6 +6899,17 @@
      "discount": 0,
      "sold_out": true,
      "link": "https://www.musinsa.com/products/5331557?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XM2D8WBRO"
+    },
+    {
+     "goods_no": "7325399",
+     "brand": "닥터마틴",
+     "name": "리더 - 다크 브라운 크레이지 호스 / 27103207",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260914/7325399/7325399_17917726845795_500.jpg",
+     "price": 170050,
+     "normal_price": 179000,
+     "discount": 5,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/7325399?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XRF7F4QEP"
     },
     {
      "goods_no": "7556946",
@@ -7214,6 +7214,17 @@
      "link": "https://www.musinsa.com/products/5488166?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=X0Gi9Eedx"
     },
     {
+     "goods_no": "4935642",
+     "brand": "벨리에",
+     "name": "프로치다 백 - 블랙",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250324/4935642/4935642_17852878067145_500.jpg",
+     "price": 339150,
+     "normal_price": 357000,
+     "discount": 5,
+     "sold_out": false,
+     "link": "https://www.musinsa.com/products/4935642?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XAoPUwOMM"
+    },
+    {
      "goods_no": "2059540",
      "brand": "에스에스알엘",
      "name": "Optimal Nylon 2way Tote Bag / Black",
@@ -7311,17 +7322,6 @@
      "discount": 50,
      "sold_out": true,
      "link": "https://www.musinsa.com/products/3426541?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XtoABbQ1s"
-    },
-    {
-     "goods_no": "4935642",
-     "brand": "벨리에",
-     "name": "프로치다 백 - 블랙",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250324/4935642/4935642_17852878067145_500.jpg",
-     "price": 339150,
-     "normal_price": 357000,
-     "discount": 5,
-     "sold_out": true,
-     "link": "https://www.musinsa.com/products/4935642?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XAoPUwOMM"
     }
    ]
   },
@@ -9899,6 +9899,17 @@
      "link": "https://www.musinsa.com/products/4980557?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XTNum7gsA"
     },
     {
+     "goods_no": "4935642",
+     "brand": "벨리에",
+     "name": "프로치다 백 - 블랙",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250324/4935642/4935642_17852878067145_500.jpg",
+     "price": 339150,
+     "normal_price": 357000,
+     "discount": 5,
+     "sold_out": false,
+     "link": "https://www.musinsa.com/products/4935642?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XAoPUwOMM"
+    },
+    {
      "goods_no": "4729762",
      "brand": "미나브",
      "name": "마가렛 스웨이드 숄더백 [다크브라운]",
@@ -9996,17 +10007,6 @@
      "discount": 10,
      "sold_out": true,
      "link": "https://www.musinsa.com/products/6081335?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XUiiqNaOV"
-    },
-    {
-     "goods_no": "4935642",
-     "brand": "벨리에",
-     "name": "프로치다 백 - 블랙",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250324/4935642/4935642_17852878067145_500.jpg",
-     "price": 339150,
-     "normal_price": 357000,
-     "discount": 5,
-     "sold_out": true,
-     "link": "https://www.musinsa.com/products/4935642?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XAoPUwOMM"
     }
    ]
   },
@@ -10092,6 +10092,17 @@
      "discount": 23,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/6005116?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XntYfJyQT"
+    },
+    {
+     "goods_no": "4935642",
+     "brand": "벨리에",
+     "name": "프로치다 백 - 블랙",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250324/4935642/4935642_17852878067145_500.jpg",
+     "price": 339150,
+     "normal_price": 357000,
+     "discount": 5,
+     "sold_out": false,
+     "link": "https://www.musinsa.com/products/4935642?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XAoPUwOMM"
     },
     {
      "goods_no": "2059540",
@@ -10180,17 +10191,6 @@
      "discount": 0,
      "sold_out": true,
      "link": "https://www.musinsa.com/products/4955545?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XglKT1VoS"
-    },
-    {
-     "goods_no": "4935642",
-     "brand": "벨리에",
-     "name": "프로치다 백 - 블랙",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250324/4935642/4935642_17852878067145_500.jpg",
-     "price": 339150,
-     "normal_price": 357000,
-     "discount": 5,
-     "sold_out": true,
-     "link": "https://www.musinsa.com/products/4935642?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XAoPUwOMM"
     }
    ]
   },
@@ -11027,6 +11027,17 @@
      "link": "https://www.musinsa.com/products/3276429?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=X1geHurLF"
     },
     {
+     "goods_no": "4935642",
+     "brand": "벨리에",
+     "name": "프로치다 백 - 블랙",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250324/4935642/4935642_17852878067145_500.jpg",
+     "price": 339150,
+     "normal_price": 357000,
+     "discount": 5,
+     "sold_out": false,
+     "link": "https://www.musinsa.com/products/4935642?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XAoPUwOMM"
+    },
+    {
      "goods_no": "3685327",
      "brand": "엔도어",
      "name": "Fine wool short coat (brown)",
@@ -11080,17 +11091,6 @@
      "discount": 10,
      "sold_out": true,
      "link": "https://www.musinsa.com/products/5897640?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=X6TE2Rmu0"
-    },
-    {
-     "goods_no": "4935642",
-     "brand": "벨리에",
-     "name": "프로치다 백 - 블랙",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250324/4935642/4935642_17852878067145_500.jpg",
-     "price": 339150,
-     "normal_price": 357000,
-     "discount": 5,
-     "sold_out": true,
-     "link": "https://www.musinsa.com/products/4935642?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XAoPUwOMM"
     },
     {
      "goods_no": "4512998",
@@ -11993,6 +11993,17 @@
      "link": "https://www.musinsa.com/products/4980557?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XTNum7gsA"
     },
     {
+     "goods_no": "4935642",
+     "brand": "벨리에",
+     "name": "프로치다 백 - 블랙",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250324/4935642/4935642_17852878067145_500.jpg",
+     "price": 339150,
+     "normal_price": 357000,
+     "discount": 5,
+     "sold_out": false,
+     "link": "https://www.musinsa.com/products/4935642?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XAoPUwOMM"
+    },
+    {
      "goods_no": "6035995",
      "brand": "다이브인",
      "name": "WASHED COTTON SWING TOP JACKET (BEIGE)",
@@ -12002,17 +12013,6 @@
      "discount": 0,
      "sold_out": true,
      "link": "https://www.musinsa.com/products/6035995?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XDWfATDkv"
-    },
-    {
-     "goods_no": "4935642",
-     "brand": "벨리에",
-     "name": "프로치다 백 - 블랙",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250324/4935642/4935642_17852878067145_500.jpg",
-     "price": 339150,
-     "normal_price": 357000,
-     "discount": 5,
-     "sold_out": true,
-     "link": "https://www.musinsa.com/products/4935642?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XAoPUwOMM"
     }
    ]
   },
@@ -13299,6 +13299,17 @@
      "link": "https://www.musinsa.com/products/4695372?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XLaP6UUGM"
     },
     {
+     "goods_no": "4935642",
+     "brand": "벨리에",
+     "name": "프로치다 백 - 블랙",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250324/4935642/4935642_17852878067145_500.jpg",
+     "price": 339150,
+     "normal_price": 357000,
+     "discount": 5,
+     "sold_out": false,
+     "link": "https://www.musinsa.com/products/4935642?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XAoPUwOMM"
+    },
+    {
      "goods_no": "5543151",
      "brand": "드로우핏",
      "name": "오버사이즈 스웨이드 라인 무스탕 자켓 [ALL BLACK]",
@@ -13341,17 +13352,6 @@
      "discount": 20,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/5572995?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XdhBVinlF"
-    },
-    {
-     "goods_no": "4935642",
-     "brand": "벨리에",
-     "name": "프로치다 백 - 블랙",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250324/4935642/4935642_17852878067145_500.jpg",
-     "price": 339150,
-     "normal_price": 357000,
-     "discount": 5,
-     "sold_out": true,
-     "link": "https://www.musinsa.com/products/4935642?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XAoPUwOMM"
     }
    ]
   },
@@ -13406,6 +13406,17 @@
      "link": "https://www.musinsa.com/products/5557008?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XGvk25FBQ"
     },
     {
+     "goods_no": "4935642",
+     "brand": "벨리에",
+     "name": "프로치다 백 - 블랙",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250324/4935642/4935642_17852878067145_500.jpg",
+     "price": 339150,
+     "normal_price": 357000,
+     "discount": 5,
+     "sold_out": false,
+     "link": "https://www.musinsa.com/products/4935642?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XAoPUwOMM"
+    },
+    {
      "goods_no": "3614226",
      "brand": "드로우핏",
      "name": "프리미어 울 발마칸 체스터 코트 [BLACK]",
@@ -13415,17 +13426,6 @@
      "discount": 20,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/3614226?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XskUMVvUa"
-    },
-    {
-     "goods_no": "4935642",
-     "brand": "벨리에",
-     "name": "프로치다 백 - 블랙",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250324/4935642/4935642_17852878067145_500.jpg",
-     "price": 339150,
-     "normal_price": 357000,
-     "discount": 5,
-     "sold_out": true,
-     "link": "https://www.musinsa.com/products/4935642?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XAoPUwOMM"
     }
    ]
   },
