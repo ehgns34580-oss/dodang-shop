@@ -2103,17 +2103,6 @@
      "link": "https://www.musinsa.com/products/7298488?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XWPHDVUI0"
     },
     {
-     "goods_no": "7299337",
-     "brand": "엔도어",
-     "name": "Fine Wool Short Coat (Purple Gray)",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260910/7299337/7299337_17895528187789_500.jpg",
-     "price": 268200,
-     "normal_price": 298000,
-     "discount": 10,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/7299337?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XF13VJORY"
-    },
-    {
      "goods_no": "4438290",
      "brand": "마인드브릿지",
      "name": "[스토커즈 PICK] [ON]두굿_[COUTURE]울 혼방 하프 발마칸 코트 - 4color",
@@ -2266,6 +2255,17 @@
      "discount": 10,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/7300104?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XGT9BV6TA"
+    },
+    {
+     "goods_no": "7299337",
+     "brand": "엔도어",
+     "name": "Fine Wool Short Coat (Purple Gray)",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260910/7299337/7299337_17895528187789_500.jpg",
+     "price": 268200,
+     "normal_price": 298000,
+     "discount": 10,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/7299337?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XF13VJORY"
     }
    ]
   },
@@ -4963,9 +4963,9 @@
      "brand": "후크",
      "name": "더 시티 코듀로이 셔츠 (차콜)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260917/7355199/7355199_17901427958203_500.jpg",
-     "price": 43800,
+     "price": 42040,
      "normal_price": 73000,
-     "discount": 40,
+     "discount": 42,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/7355199?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XKP0N02QX"
     },
@@ -5245,7 +5245,7 @@
      "goods_no": "6761483",
      "brand": "무신사 스탠다드",
      "name": "[리뉴얼] [힛탠다드] 크루 넥 긴소매 언더셔츠 [블랙]",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260701/6761483/6761483_17955054392767_500.jpg",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260701/6761483/6761483_17962883009932_500.jpg",
      "price": 14900,
      "normal_price": 15900,
      "discount": 6,
@@ -5842,9 +5842,9 @@
      "brand": "덴메이드",
      "name": "DEN0861 Selvedge Wide Fit (Mid Indigo)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20210315/1844467/1844467_17182597173079_500.jpg",
-     "price": 83140,
+     "price": 99900,
      "normal_price": 126000,
-     "discount": 34,
+     "discount": 21,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/1844467?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XUT1y6ynv"
     },
@@ -6294,17 +6294,6 @@
      "link": "https://www.musinsa.com/products/6719690?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XJ6H2WYZ8"
     },
     {
-     "goods_no": "7219358",
-     "brand": "아웃스탠딩",
-     "name": "JAPANESE URAKE JERSEY TUBULAR SWEAT_3%MELANGE GRAY",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260901/7219358/7219358_17893002736135_500.jpg",
-     "price": 88200,
-     "normal_price": 98000,
-     "discount": 10,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/7219358?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=X709NOPU1"
-    },
-    {
      "goods_no": "7462900",
      "brand": "247시리즈",
      "name": "POLARTEC 플리스 크루넥 DARK NAVY",
@@ -6314,6 +6303,17 @@
      "discount": 10,
      "sold_out": true,
      "link": "https://www.musinsa.com/products/7462900?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XOC2BAK2R"
+    },
+    {
+     "goods_no": "7219358",
+     "brand": "아웃스탠딩",
+     "name": "JAPANESE URAKE JERSEY TUBULAR SWEAT_3%MELANGE GRAY",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260901/7219358/7219358_17893002736135_500.jpg",
+     "price": 88200,
+     "normal_price": 98000,
+     "discount": 10,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/7219358?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=X709NOPU1"
     }
    ]
   },
@@ -6666,9 +6666,9 @@
      "brand": "포컬트",
      "name": "플루이드 더비슈즈",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260922/7397459/7397459_17900852944853_500.jpg",
-     "price": 77930,
+     "price": 89900,
      "normal_price": 139000,
-     "discount": 44,
+     "discount": 35,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/7397459?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XU8VBPVGL"
     }
@@ -7114,7 +7114,7 @@
      "price": 44890,
      "normal_price": 49900,
      "discount": 10,
-     "sold_out": false,
+     "sold_out": true,
      "link": "https://www.musinsa.com/products/3352487?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XN4QAHHE4"
     }
    ]
@@ -14600,17 +14600,6 @@
      "link": "https://www.musinsa.com/products/3685327?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XBemzTYCR"
     },
     {
-     "goods_no": "7299337",
-     "brand": "엔도어",
-     "name": "Fine Wool Short Coat (Purple Gray)",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260910/7299337/7299337_17895528187789_500.jpg",
-     "price": 268200,
-     "normal_price": 298000,
-     "discount": 10,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/7299337?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XF13VJORY"
-    },
-    {
      "goods_no": "7300170",
      "brand": "엔도어",
      "name": "Morrow Hooded Duffle Short Coat (Brown Bokashi)",
@@ -14862,6 +14851,17 @@
      "discount": 10,
      "sold_out": true,
      "link": "https://www.musinsa.com/products/7266528?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XPRO1R122"
+    },
+    {
+     "goods_no": "7299337",
+     "brand": "엔도어",
+     "name": "Fine Wool Short Coat (Purple Gray)",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260910/7299337/7299337_17895528187789_500.jpg",
+     "price": 268200,
+     "normal_price": 298000,
+     "discount": 10,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/7299337?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XF13VJORY"
     },
     {
      "goods_no": "4512998",
