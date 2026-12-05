@@ -426,9 +426,9 @@
      "brand": "지오다노",
      "name": "베이직 레더 벨트 130004 [3color]",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20201014/1648533/1648533_17270705853796_500.jpg",
-     "price": 18810,
+     "price": 16270,
      "normal_price": 19800,
-     "discount": 5,
+     "discount": 18,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/1648533?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=X9RBRB7C7"
     },
@@ -1772,9 +1772,9 @@
      "brand": "노이어",
      "name": "캐시미어 오버핏 싱글 코트 (브라운)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20251128/5789151/5789151_17643145792810_500.jpg",
-     "price": 279000,
+     "price": 261630,
      "normal_price": 372000,
-     "discount": 25,
+     "discount": 30,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/5789151?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XTP8I2S36"
     },
@@ -2000,9 +2000,9 @@
      "brand": "노이어",
      "name": "캐시미어 더블 브레스티드 코트 (블랙)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20220825/2741026/2741026_17255211696752_500.jpg",
-     "price": 318700,
+     "price": 316100,
      "normal_price": 425000,
-     "discount": 25,
+     "discount": 26,
      "sold_out": true,
      "link": "https://www.musinsa.com/products/2741026?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XJXHEUA3P"
     },
@@ -3280,9 +3280,9 @@
      "brand": "노이어",
      "name": "코듀로이 클래식 테일러드 자켓 (블랙)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20261103/7690250/7690250_17936734387665_500.jpg",
-     "price": 268200,
+     "price": 254790,
      "normal_price": 298000,
-     "discount": 10,
+     "discount": 15,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/7690250?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XBWED5Y1U"
     },
@@ -3376,9 +3376,9 @@
      "brand": "노이어",
      "name": "벨벳 웨스턴 크롭 블루종 (네이비)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250910/5433463/5433463_17574633524052_500.jpg",
-     "price": 154350,
+     "price": 178610,
      "normal_price": 245000,
-     "discount": 37,
+     "discount": 27,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/5433463?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XOexE9PiJ"
     },
@@ -3527,9 +3527,9 @@
      "brand": "노이어",
      "name": "벨벳 웨스턴 크롭 블루종 (블랙)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250910/5433464/5433464_17574633584159_500.jpg",
-     "price": 183700,
+     "price": 178610,
      "normal_price": 245000,
-     "discount": 25,
+     "discount": 27,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/5433464?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XbRRMPvp2"
     },
@@ -6692,6 +6692,17 @@
      "link": "https://www.musinsa.com/products/5705621?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=X0HZVLV03"
     },
     {
+     "goods_no": "5437440",
+     "brand": "어그",
+     "name": "[MEN] 클래식 미니 - 체스넛 / 1002072-CHE",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250910/5437440/5437440_17930623353833_500.jpg",
+     "price": 278000,
+     "normal_price": 278000,
+     "discount": 0,
+     "sold_out": false,
+     "link": "https://www.musinsa.com/products/5437440?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=X1A66YK8R"
+    },
+    {
      "goods_no": "5437442",
      "brand": "어그",
      "name": "[MEN] 클래식 울트라 미니 - 체스넛 / 1137391-CHE",
@@ -6879,17 +6890,6 @@
      "link": "https://www.musinsa.com/products/4483656?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XKS1KRGO2"
     },
     {
-     "goods_no": "5437440",
-     "brand": "어그",
-     "name": "[MEN] 클래식 미니 - 체스넛 / 1002072-CHE",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250910/5437440/5437440_17930623353833_500.jpg",
-     "price": 278000,
-     "normal_price": 278000,
-     "discount": 0,
-     "sold_out": true,
-     "link": "https://www.musinsa.com/products/5437440?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=X1A66YK8R"
-    },
-    {
      "goods_no": "5331556",
      "brand": "어그",
      "name": "[MEN] 타즈먼 II - 블랙 / 1174671-BLK",
@@ -7001,9 +7001,9 @@
      "brand": "지오다노",
      "name": "베이직 레더 벨트 130004 [3color]",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20201014/1648533/1648533_17270705853796_500.jpg",
-     "price": 18810,
+     "price": 16270,
      "normal_price": 19800,
-     "discount": 5,
+     "discount": 18,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/1648533?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=X9RBRB7C7"
     },
@@ -10858,9 +10858,9 @@
      "brand": "노이어",
      "name": "벨벳 웨스턴 크롭 블루종 (네이비)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250910/5433463/5433463_17574633524052_500.jpg",
-     "price": 154350,
+     "price": 178610,
      "normal_price": 245000,
-     "discount": 37,
+     "discount": 27,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/5433463?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XOexE9PiJ"
     },
