@@ -3030,9 +3030,9 @@
      "brand": "커넥트킨록",
      "name": "하이넥 라인 무스탕 자켓 (4Color)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20231017/3635002/3635002_17633603048478_500.jpg",
-     "price": 139000,
+     "price": 216750,
      "normal_price": 289000,
-     "discount": 52,
+     "discount": 25,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/3635002?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XCcvEYj6s"
     },
@@ -7148,17 +7148,6 @@
      "link": "https://www.musinsa.com/products/7140044?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=X5JYQ8QYA"
     },
     {
-     "goods_no": "7359351",
-     "brand": "마지언타이틀",
-     "name": "Sortie Bag / Suede Brown",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260917/7359351/7359351_17896372995267_500.jpg",
-     "price": 188100,
-     "normal_price": 209000,
-     "discount": 10,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/7359351?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XR2M0XP4C"
-    },
-    {
      "goods_no": "5385028",
      "brand": "드로우핏",
      "name": "밴스 레더 크로스 토트백 [BLACK]",
@@ -7300,6 +7289,17 @@
      "discount": 10,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/4489271?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XvFAWThYz"
+    },
+    {
+     "goods_no": "7359351",
+     "brand": "마지언타이틀",
+     "name": "Sortie Bag / Suede Brown",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260917/7359351/7359351_17896372995267_500.jpg",
+     "price": 188100,
+     "normal_price": 209000,
+     "discount": 10,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/7359351?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XR2M0XP4C"
     },
     {
      "goods_no": "3426541",
