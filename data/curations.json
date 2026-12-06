@@ -6846,6 +6846,17 @@
      "link": "https://www.musinsa.com/products/3976350?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XVG6qcC0U"
     },
     {
+     "goods_no": "7556946",
+     "brand": "로맨틱무브",
+     "name": "간트 퍼 윈터 슬립온 R26U001 (다크블루)",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20261019/7556946/7556946_17936968729150_500.jpg",
+     "price": 116100,
+     "normal_price": 215000,
+     "discount": 46,
+     "sold_out": false,
+     "link": "https://www.musinsa.com/products/7556946?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XIVJX1KXD"
+    },
+    {
      "goods_no": "7556950",
      "brand": "로맨틱무브",
      "name": "간트 퍼 윈터 슬립온 R26U001 (브라운)",
@@ -6910,17 +6921,6 @@
      "discount": 5,
      "sold_out": true,
      "link": "https://www.musinsa.com/products/7325399?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XRF7F4QEP"
-    },
-    {
-     "goods_no": "7556946",
-     "brand": "로맨틱무브",
-     "name": "간트 퍼 윈터 슬립온 R26U001 (다크블루)",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20261019/7556946/7556946_17936968729150_500.jpg",
-     "price": 116100,
-     "normal_price": 215000,
-     "discount": 46,
-     "sold_out": true,
-     "link": "https://www.musinsa.com/products/7556946?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XIVJX1KXD"
     }
    ]
   },
@@ -7114,7 +7114,7 @@
      "price": 44890,
      "normal_price": 49900,
      "discount": 10,
-     "sold_out": false,
+     "sold_out": true,
      "link": "https://www.musinsa.com/products/3352487?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XN4QAHHE4"
     }
    ]
@@ -12370,9 +12370,9 @@
      "brand": "노이어",
      "name": "디스트로이드 플레어 데님 팬츠 (블랙)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20230906/3536748/3536748_17618876771391_500.jpg",
-     "price": 83160,
+     "price": 78750,
      "normal_price": 125000,
-     "discount": 33,
+     "discount": 37,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/3536748?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XGXTvwiWw"
     },
