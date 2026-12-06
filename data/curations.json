@@ -15785,17 +15785,6 @@
  ],
  "popular": [
   {
-   "goods_no": "5453617",
-   "brand": "수아레",
-   "name": "(XXL 추가) 데일리 헨리넥 니트 - 5 COLOR",
-   "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250912/5453617/5453617_17593914818524_500.jpg",
-   "price": 33000,
-   "normal_price": 0,
-   "discount": 44,
-   "sold_out": false,
-   "link": "https://www.musinsa.com/products/5453617?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_popular_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=Xwt6XONaf"
-  },
-  {
    "goods_no": "6948481",
    "brand": "트릴리온",
    "name": "[기획] 에센셜 CP 이중지 크롭 긴팔티_7color",
@@ -15805,6 +15794,17 @@
    "discount": 39,
    "sold_out": false,
    "link": "https://www.musinsa.com/products/6948481?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_popular_goodslink&source=XS9RSK2M2"
+  },
+  {
+   "goods_no": "5453617",
+   "brand": "수아레",
+   "name": "(XXL 추가) 데일리 헨리넥 니트 - 5 COLOR",
+   "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250912/5453617/5453617_17593914818524_500.jpg",
+   "price": 33000,
+   "normal_price": 0,
+   "discount": 44,
+   "sold_out": false,
+   "link": "https://www.musinsa.com/products/5453617?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_popular_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=Xwt6XONaf"
   },
   {
    "goods_no": "2723767",
@@ -15873,17 +15873,6 @@
    "link": "https://www.musinsa.com/products/1220731?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_popular_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=Xza1W21mQ"
   },
   {
-   "goods_no": "4750069",
-   "brand": "워크온바디오프",
-   "name": "[패션플래닛PICK] [사계절/기모] 레베 세미 와이드 원턱 슬랙스 (3color)",
-   "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250203/4750069/4750069_17895471637496_500.jpg",
-   "price": 46900,
-   "normal_price": 0,
-   "discount": 30,
-   "sold_out": false,
-   "link": "https://www.musinsa.com/products/4750069?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_popular_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XRUcQhGnM"
-  },
-  {
    "goods_no": "3690591",
    "brand": "시그니처",
    "name": "[겨울기획]소프트 헤비 코듀로이 원턱 밴딩 팬츠[3COLORS]",
@@ -15893,6 +15882,17 @@
    "discount": 50,
    "sold_out": false,
    "link": "https://www.musinsa.com/products/3690591?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_popular_goodslink&source=XWXR7GLP6"
+  },
+  {
+   "goods_no": "4750069",
+   "brand": "워크온바디오프",
+   "name": "[패션플래닛PICK] [사계절/기모] 레베 세미 와이드 원턱 슬랙스 (3color)",
+   "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250203/4750069/4750069_17895471637496_500.jpg",
+   "price": 46900,
+   "normal_price": 0,
+   "discount": 30,
+   "sold_out": false,
+   "link": "https://www.musinsa.com/products/4750069?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_popular_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XRUcQhGnM"
   }
  ]
 }
