@@ -18,17 +18,6 @@
      "link": "https://www.musinsa.com/products/7544361?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XQVIKDJW9"
     },
     {
-     "goods_no": "4693991",
-     "brand": "모드나인",
-     "name": "Black Soul - MOD7",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250102/4693991/4693991_17357955091993_500.jpg",
-     "price": 158000,
-     "normal_price": 158000,
-     "discount": 0,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/4693991?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XCK77E5C4"
-    },
-    {
      "goods_no": "4450419",
      "brand": "편마",
      "name": "Merino Wool 100 Round Neck Knit - (6 Color)",
@@ -60,6 +49,17 @@
      "discount": 25,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/7360112?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XQM1WCRHQ"
+    },
+    {
+     "goods_no": "4693991",
+     "brand": "모드나인",
+     "name": "Black Soul - MOD7",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250102/4693991/4693991_17357955091993_500.jpg",
+     "price": 158000,
+     "normal_price": 158000,
+     "discount": 0,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/4693991?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XCK77E5C4"
     }
    ]
   },
@@ -2343,9 +2343,9 @@
      "brand": "노이어",
      "name": "알파카 부클 맥시 코트 (브라운)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20251119/5753157/5753157_17636233449199_500.jpg",
-     "price": 296800,
+     "price": 279000,
      "normal_price": 465000,
-     "discount": 36,
+     "discount": 40,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/5753157?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XK9NLVR3Q"
     },
@@ -2469,17 +2469,6 @@
      "discount": 50,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/4502376?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XVHGPKXXR"
-    },
-    {
-     "goods_no": "7079068",
-     "brand": "노이즈",
-     "name": "[김승환 콜라보] 빈티지 워시드 레더 카 코트_[BLACK]",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260814/7079068/7079068_17881617005841_500.jpg",
-     "price": 82000,
-     "normal_price": 175000,
-     "discount": 53,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/7079068?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=X324FN5EA"
     },
     {
      "goods_no": "5205783",
@@ -2645,6 +2634,17 @@
      "discount": 45,
      "sold_out": true,
      "link": "https://www.musinsa.com/products/4342694?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XQ592JKJ9"
+    },
+    {
+     "goods_no": "7079068",
+     "brand": "노이즈",
+     "name": "[김승환 콜라보] 빈티지 워시드 레더 카 코트_[BLACK]",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260814/7079068/7079068_17881617005841_500.jpg",
+     "price": 82000,
+     "normal_price": 175000,
+     "discount": 53,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/7079068?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=X324FN5EA"
     },
     {
      "goods_no": "7390715",
@@ -3914,9 +3914,9 @@
      "brand": "노이어",
      "name": "가먼트 워싱 디테쳐블 필드 자켓 (애쉬브라운)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20251016/5599260/5599260_17606235281854_500.jpg",
-     "price": 158200,
+     "price": 147000,
      "normal_price": 245000,
-     "discount": 35,
+     "discount": 40,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/5599260?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XhnYKwimY"
     },
@@ -7177,7 +7177,7 @@
      "price": 44890,
      "normal_price": 49900,
      "discount": 10,
-     "sold_out": false,
+     "sold_out": true,
      "link": "https://www.musinsa.com/products/3352487?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XN4QAHHE4"
     }
    ]
@@ -7627,9 +7627,9 @@
      "brand": "노이어",
      "name": "알파카 부클 맥시 코트 (브라운)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20251119/5753157/5753157_17636233449199_500.jpg",
-     "price": 296800,
+     "price": 279000,
      "normal_price": 465000,
-     "discount": 36,
+     "discount": 40,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/5753157?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XK9NLVR3Q"
     },
@@ -7987,9 +7987,9 @@
      "brand": "노이어",
      "name": "알파카 부클 맥시 코트 (브라운)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20251119/5753157/5753157_17636233449199_500.jpg",
-     "price": 296800,
+     "price": 279000,
      "normal_price": 465000,
-     "discount": 36,
+     "discount": 40,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/5753157?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XK9NLVR3Q"
     },
@@ -10995,9 +10995,9 @@
      "brand": "노이어",
      "name": "가먼트 워싱 디테쳐블 필드 자켓 (애쉬브라운)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20251016/5599260/5599260_17606235281854_500.jpg",
-     "price": 158200,
+     "price": 147000,
      "normal_price": 245000,
-     "discount": 35,
+     "discount": 40,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/5599260?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XhnYKwimY"
     },
@@ -15568,9 +15568,9 @@
      "brand": "노이어",
      "name": "알파카 부클 맥시 코트 (브라운)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20251119/5753157/5753157_17636233449199_500.jpg",
-     "price": 296800,
+     "price": 279000,
      "normal_price": 465000,
-     "discount": 36,
+     "discount": 40,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/5753157?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XK9NLVR3Q"
     },
