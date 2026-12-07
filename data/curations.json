@@ -6460,9 +6460,9 @@
      "brand": "고스트리퍼블릭",
      "name": "커브드 사이드 핀턱 벌룬 스웨트팬츠 GLP-650_그레이",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250811/5308541/5308541_17560977545600_500.jpg",
-     "price": 34900,
+     "price": 39900,
      "normal_price": 49900,
-     "discount": 30,
+     "discount": 20,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/5308541?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=X6nnhKg0W"
     }
@@ -6714,6 +6714,28 @@
      "link": "https://www.musinsa.com/products/5437442?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XESnF1bKj"
     },
     {
+     "goods_no": "5331557",
+     "brand": "어그",
+     "name": "[MEN] 타즈먼 II - 체스넛 / 1174671-CHE",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250818/5331557/5331557_17574083006233_500.jpg",
+     "price": 198000,
+     "normal_price": 198000,
+     "discount": 0,
+     "sold_out": false,
+     "link": "https://www.musinsa.com/products/5331557?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XM2D8WBRO"
+    },
+    {
+     "goods_no": "5334822",
+     "brand": "어그",
+     "name": "[MEN] 타즈먼 II - 더스티드 코코아 / 1174671-DDCC",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250819/5334822/5334822_17574083161603_500.jpg",
+     "price": 198000,
+     "normal_price": 198000,
+     "discount": 0,
+     "sold_out": false,
+     "link": "https://www.musinsa.com/products/5334822?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XLCJC4C9N"
+    },
+    {
      "goods_no": "1128656",
      "brand": "커스텀에이드",
      "name": "루틴 소가죽 코만도 첼시부츠 4.5cm (CR0011BK)",
@@ -6877,28 +6899,6 @@
      "discount": 0,
      "sold_out": true,
      "link": "https://www.musinsa.com/products/5331556?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XDA4EG07Y"
-    },
-    {
-     "goods_no": "5331557",
-     "brand": "어그",
-     "name": "[MEN] 타즈먼 II - 체스넛 / 1174671-CHE",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250818/5331557/5331557_17574083006233_500.jpg",
-     "price": 198000,
-     "normal_price": 198000,
-     "discount": 0,
-     "sold_out": true,
-     "link": "https://www.musinsa.com/products/5331557?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XM2D8WBRO"
-    },
-    {
-     "goods_no": "5334822",
-     "brand": "어그",
-     "name": "[MEN] 타즈먼 II - 더스티드 코코아 / 1174671-DDCC",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250819/5334822/5334822_17574083161603_500.jpg",
-     "price": 198000,
-     "normal_price": 198000,
-     "discount": 0,
-     "sold_out": true,
-     "link": "https://www.musinsa.com/products/5334822?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XLCJC4C9N"
     },
     {
      "goods_no": "7325399",
@@ -7089,9 +7089,9 @@
      "brand": "미민",
      "name": "미민 투홀 핑거홀 터치장갑 36colors",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20211228/2285288/2285288_17939251951603_500.jpg",
-     "price": 23510,
+     "price": 27650,
      "normal_price": 35000,
-     "discount": 33,
+     "discount": 21,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/2285288?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XN7KJ0WGI"
     },
