@@ -2857,9 +2857,9 @@
      "brand": "티엔지티",
      "name": "European Goose Down Loop-Button Long Jacket (Black) TNJU6F206BK",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20261006/7460200/7460200_17912705359173_500.jpg",
-     "price": 271200,
+     "price": 203400,
      "normal_price": 339000,
-     "discount": 20,
+     "discount": 40,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/7460200?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XUSS2SZZU"
     },
@@ -2879,9 +2879,9 @@
      "brand": "티엔지티",
      "name": "Karakoram European Goose Down Jacket (Black) TNJU6F205BK",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20261006/7460510/7460510_17913467660009_500.jpg",
-     "price": 263200,
+     "price": 197400,
      "normal_price": 329000,
-     "discount": 20,
+     "discount": 40,
      "sold_out": true,
      "link": "https://www.musinsa.com/products/7460510?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XHV44JKEL"
     },
@@ -2901,9 +2901,9 @@
      "brand": "티엔지티",
      "name": "European Goose Down Mid-Length Parka (Black) TNJU6F207BK",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20261006/7460217/7460217_17912705228594_500.jpg",
-     "price": 263200,
+     "price": 197400,
      "normal_price": 329000,
-     "discount": 20,
+     "discount": 40,
      "sold_out": true,
      "link": "https://www.musinsa.com/products/7460217?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=X3YFYC7XI"
     }
@@ -4645,7 +4645,7 @@
     {
      "goods_no": "5328219",
      "brand": "효지",
-     "name": "[데일리룸 PICK] FW 워셔블 에센셜 라운드 크롭 니트 가디건 (7컬러)",
+     "name": "[패션플래닛 PICK] FW 워셔블 에센셜 라운드 크롭 니트 가디건 (7컬러)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250817/5328219/5328219_17949801983881_500.jpg",
      "price": 38430,
      "normal_price": 75000,
@@ -6346,17 +6346,6 @@
      "link": "https://www.musinsa.com/products/6710486?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XZWWZ68QD"
     },
     {
-     "goods_no": "7462900",
-     "brand": "247시리즈",
-     "name": "POLARTEC 플리스 크루넥 DARK NAVY",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20261006/7462900/7462900_17913404384289_500.jpg",
-     "price": 80190,
-     "normal_price": 99000,
-     "discount": 19,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/7462900?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XOC2BAK2R"
-    },
-    {
      "goods_no": "6719690",
      "brand": "무신사 스탠다드",
      "name": "기모 스웨트셔츠 [토프]",
@@ -6366,6 +6355,17 @@
      "discount": 15,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/6719690?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XJ6H2WYZ8"
+    },
+    {
+     "goods_no": "7462900",
+     "brand": "247시리즈",
+     "name": "POLARTEC 플리스 크루넥 DARK NAVY",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20261006/7462900/7462900_17913404384289_500.jpg",
+     "price": 80190,
+     "normal_price": 99000,
+     "discount": 19,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/7462900?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XOC2BAK2R"
     },
     {
      "goods_no": "7219358",
@@ -6777,17 +6777,6 @@
      "link": "https://www.musinsa.com/products/5437442?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XESnF1bKj"
     },
     {
-     "goods_no": "5331556",
-     "brand": "어그",
-     "name": "[MEN] 타즈먼 II - 블랙 / 1174671-BLK",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250818/5331556/5331556_17574082744902_500.jpg",
-     "price": 198000,
-     "normal_price": 198000,
-     "discount": 0,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/5331556?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XDA4EG07Y"
-    },
-    {
      "goods_no": "5331557",
      "brand": "어그",
      "name": "[MEN] 타즈먼 II - 체스넛 / 1174671-CHE",
@@ -6962,6 +6951,17 @@
      "discount": 49,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/4483656?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XKS1KRGO2"
+    },
+    {
+     "goods_no": "5331556",
+     "brand": "어그",
+     "name": "[MEN] 타즈먼 II - 블랙 / 1174671-BLK",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250818/5331556/5331556_17574082744902_500.jpg",
+     "price": 198000,
+     "normal_price": 198000,
+     "discount": 0,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/5331556?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XDA4EG07Y"
     },
     {
      "goods_no": "7325399",
@@ -7561,9 +7561,9 @@
      "brand": "티엔지티",
      "name": "European Goose Down Loop-Button Long Jacket (Black) TNJU6F206BK",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20261006/7460200/7460200_17912705359173_500.jpg",
-     "price": 271200,
+     "price": 203400,
      "normal_price": 339000,
-     "discount": 20,
+     "discount": 40,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/7460200?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XUSS2SZZU"
     },
@@ -13973,7 +13973,7 @@
     {
      "goods_no": "7066721",
      "brand": "효지",
-     "name": "26 FW 스트레이트 카치온 팬츠 (3컬러)",
+     "name": "[패션플래닛 PICK] 26 FW 스트레이트 카치온 팬츠 (3컬러)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260813/7066721/7066721_17878170312683_500.jpg",
      "price": 39900,
      "normal_price": 77000,
@@ -15373,9 +15373,9 @@
      "brand": "티엔지티",
      "name": "European Goose Down Loop-Button Long Jacket (Black) TNJU6F206BK",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20261006/7460200/7460200_17912705359173_500.jpg",
-     "price": 271200,
+     "price": 203400,
      "normal_price": 339000,
-     "discount": 20,
+     "discount": 40,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/7460200?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XUSS2SZZU"
     },
@@ -15439,9 +15439,9 @@
      "brand": "티엔지티",
      "name": "European Goose Down Mid-Length Parka (Black) TNJU6F207BK",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20261006/7460217/7460217_17912705228594_500.jpg",
-     "price": 263200,
+     "price": 197400,
      "normal_price": 329000,
-     "discount": 20,
+     "discount": 40,
      "sold_out": true,
      "link": "https://www.musinsa.com/products/7460217?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=X3YFYC7XI"
     }
