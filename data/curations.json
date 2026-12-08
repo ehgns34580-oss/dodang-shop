@@ -44,9 +44,9 @@
      "brand": "마지언타이틀",
      "name": "Sortie Bag / Leather Black",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260917/7360112/7360112_17896460947532_500.jpg",
-     "price": 156560,
+     "price": 167200,
      "normal_price": 209000,
-     "discount": 25,
+     "discount": 20,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/7360112?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XQM1WCRHQ"
     },
@@ -2473,7 +2473,7 @@
     {
      "goods_no": "7079068",
      "brand": "노이즈",
-     "name": "[김승환 콜라보] 빈티지 워시드 레더 카 코트_[BLACK]",
+     "name": "빈티지 워시드 레더 카 코트_[BLACK]",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260814/7079068/7079068_17881617005841_500.jpg",
      "price": 94800,
      "normal_price": 175000,
@@ -6777,6 +6777,17 @@
      "link": "https://www.musinsa.com/products/5437442?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XESnF1bKj"
     },
     {
+     "goods_no": "5331556",
+     "brand": "어그",
+     "name": "[MEN] 타즈먼 II - 블랙 / 1174671-BLK",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250818/5331556/5331556_17574082744902_500.jpg",
+     "price": 198000,
+     "normal_price": 198000,
+     "discount": 0,
+     "sold_out": false,
+     "link": "https://www.musinsa.com/products/5331556?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XDA4EG07Y"
+    },
+    {
      "goods_no": "5331557",
      "brand": "어그",
      "name": "[MEN] 타즈먼 II - 체스넛 / 1174671-CHE",
@@ -6951,17 +6962,6 @@
      "discount": 49,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/4483656?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XKS1KRGO2"
-    },
-    {
-     "goods_no": "5331556",
-     "brand": "어그",
-     "name": "[MEN] 타즈먼 II - 블랙 / 1174671-BLK",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250818/5331556/5331556_17574082744902_500.jpg",
-     "price": 198000,
-     "normal_price": 198000,
-     "discount": 0,
-     "sold_out": true,
-     "link": "https://www.musinsa.com/products/5331556?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XDA4EG07Y"
     },
     {
      "goods_no": "7325399",
@@ -7193,9 +7193,9 @@
      "brand": "마지언타이틀",
      "name": "Sortie Bag / Leather Black",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260917/7360112/7360112_17896460947532_500.jpg",
-     "price": 156560,
+     "price": 167200,
      "normal_price": 209000,
-     "discount": 25,
+     "discount": 20,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/7360112?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XQM1WCRHQ"
     },
@@ -7215,9 +7215,9 @@
      "brand": "마지언타이틀",
      "name": "Sortie Bag / Suede Brown",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260917/7359351/7359351_17896372995267_500.jpg",
-     "price": 188100,
+     "price": 209000,
      "normal_price": 209000,
-     "discount": 10,
+     "discount": 0,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/7359351?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XR2M0XP4C"
     },
