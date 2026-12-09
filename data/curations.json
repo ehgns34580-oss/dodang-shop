@@ -2809,6 +2809,17 @@
      "link": "https://www.musinsa.com/products/3583487?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=Xv44dZ7p0"
     },
     {
+     "goods_no": "5536247",
+     "brand": "티엔지티",
+     "name": "European-goose Corduroy Down Jumper (Dark Navy) TNJU5F206N2",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250926/5536247/5536247_17588600667760_500.jpg",
+     "price": 156060,
+     "normal_price": 289000,
+     "discount": 46,
+     "sold_out": false,
+     "link": "https://www.musinsa.com/products/5536247?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XY7HO1BIJ"
+    },
+    {
      "goods_no": "5348261",
      "brand": "벨리에",
      "name": "크로스 라인 후디드 구스 다운 - 블랙",
@@ -2884,17 +2895,6 @@
      "discount": 40,
      "sold_out": true,
      "link": "https://www.musinsa.com/products/7460510?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XHV44JKEL"
-    },
-    {
-     "goods_no": "5536247",
-     "brand": "티엔지티",
-     "name": "European-goose Corduroy Down Jumper (Dark Navy) TNJU5F206N2",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250926/5536247/5536247_17588600667760_500.jpg",
-     "price": 173400,
-     "normal_price": 289000,
-     "discount": 40,
-     "sold_out": true,
-     "link": "https://www.musinsa.com/products/5536247?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XY7HO1BIJ"
     },
     {
      "goods_no": "7460217",
@@ -4299,7 +4299,7 @@
     {
      "goods_no": "5328224",
      "brand": "효지",
-     "name": "[데일리룸 PICK] FW 워셔블 케이블 크롭 헨리넥 니트 (8컬러)",
+     "name": "[젠플록스 PICK] FW 워셔블 케이블 크롭 헨리넥 니트 (8컬러)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250817/5328224/5328224_17967169218361_500.jpg",
      "price": 35420,
      "normal_price": 65200,
@@ -6777,17 +6777,6 @@
      "link": "https://www.musinsa.com/products/5437442?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XESnF1bKj"
     },
     {
-     "goods_no": "5331556",
-     "brand": "어그",
-     "name": "[MEN] 타즈먼 II - 블랙 / 1174671-BLK",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250818/5331556/5331556_17574082744902_500.jpg",
-     "price": 198000,
-     "normal_price": 198000,
-     "discount": 0,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/5331556?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XDA4EG07Y"
-    },
-    {
      "goods_no": "5331557",
      "brand": "어그",
      "name": "[MEN] 타즈먼 II - 체스넛 / 1174671-CHE",
@@ -6962,6 +6951,17 @@
      "discount": 49,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/4483656?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XKS1KRGO2"
+    },
+    {
+     "goods_no": "5331556",
+     "brand": "어그",
+     "name": "[MEN] 타즈먼 II - 블랙 / 1174671-BLK",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250818/5331556/5331556_17574082744902_500.jpg",
+     "price": 198000,
+     "normal_price": 198000,
+     "discount": 0,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/5331556?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XDA4EG07Y"
     },
     {
      "goods_no": "7325399",
@@ -7162,7 +7162,7 @@
      "goods_no": "4529877",
      "brand": "무센트",
      "name": "시그니처 체크 머플러 (37컬러)",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20241017/4529877/4529877_17292358530291_500.jpg",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20241017/4529877/4529877_17967792502176_500.jpg",
      "price": 25120,
      "normal_price": 59900,
      "discount": 58,
