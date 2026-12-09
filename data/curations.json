@@ -2166,17 +2166,6 @@
      "link": "https://www.musinsa.com/products/7298488?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XWPHDVUI0"
     },
     {
-     "goods_no": "7299337",
-     "brand": "엔도어",
-     "name": "Fine Wool Short Coat (Purple Gray)",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260910/7299337/7299337_17895528187789_500.jpg",
-     "price": 238400,
-     "normal_price": 298000,
-     "discount": 20,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/7299337?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XF13VJORY"
-    },
-    {
      "goods_no": "4438290",
      "brand": "마인드브릿지",
      "name": "[스토커즈 PICK] [ON]두굿_[COUTURE]울 혼방 하프 발마칸 코트 - 4color",
@@ -2329,6 +2318,17 @@
      "discount": 30,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/7300104?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XGT9BV6TA"
+    },
+    {
+     "goods_no": "7299337",
+     "brand": "엔도어",
+     "name": "Fine Wool Short Coat (Purple Gray)",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260910/7299337/7299337_17895528187789_500.jpg",
+     "price": 238400,
+     "normal_price": 298000,
+     "discount": 20,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/7299337?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XF13VJORY"
     }
    ]
   },
@@ -3019,7 +3019,7 @@
      "brand": "스파오",
      "name": "[씬라이트] 후드 재킷_SPJPG4TC24",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260714/6838640/6838640_17923731815532_500.jpg",
-     "price": 53800,
+     "price": 53900,
      "normal_price": 59900,
      "discount": 10,
      "sold_out": false,
@@ -8404,7 +8404,7 @@
      "brand": "스파오",
      "name": "[씬라이트] 후드 재킷_SPJPG4TC24",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260714/6838640/6838640_17923731815532_500.jpg",
-     "price": 53800,
+     "price": 53900,
      "normal_price": 59900,
      "discount": 10,
      "sold_out": false,
@@ -14490,17 +14490,6 @@
      "link": "https://www.musinsa.com/products/3685327?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XBemzTYCR"
     },
     {
-     "goods_no": "7299337",
-     "brand": "엔도어",
-     "name": "Fine Wool Short Coat (Purple Gray)",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260910/7299337/7299337_17895528187789_500.jpg",
-     "price": 238400,
-     "normal_price": 298000,
-     "discount": 20,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/7299337?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XF13VJORY"
-    },
-    {
      "goods_no": "7300170",
      "brand": "엔도어",
      "name": "Morrow Hooded Duffle Short Coat (Brown Bokashi)",
@@ -14741,6 +14730,17 @@
      "discount": 10,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/7544361?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XQVIKDJW9"
+    },
+    {
+     "goods_no": "7299337",
+     "brand": "엔도어",
+     "name": "Fine Wool Short Coat (Purple Gray)",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260910/7299337/7299337_17895528187789_500.jpg",
+     "price": 238400,
+     "normal_price": 298000,
+     "discount": 20,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/7299337?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XF13VJORY"
     },
     {
      "goods_no": "4512998",
