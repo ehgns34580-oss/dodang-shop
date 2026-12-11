@@ -1065,7 +1065,7 @@
      "goods_no": "5468292",
      "brand": "엑스오엑스",
      "name": "에센셜 라운드 크롭 니트 (7color)",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250916/5468292/5468292_17949876019831_500.jpg",
+     "image": "https://image.msscdn.net/thumbnails/images/prd_img/20250916/5468292/detail_5468292_17951609732473_500.jpg",
      "price": 27800,
      "normal_price": 66000,
      "discount": 58,
@@ -1076,7 +1076,7 @@
      "goods_no": "5468530",
      "brand": "엑스오엑스",
      "name": "에센셜 라운드 크롭 니트 가디건 (6color)",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250916/5468530/5468530_17962834422954_500.jpg",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250916/5468530/5468530_17969732805965_500.jpg",
      "price": 29000,
      "normal_price": 69000,
      "discount": 58,
@@ -3276,17 +3276,6 @@
      "link": "https://www.musinsa.com/products/4390860?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XKQ1DV6J9"
     },
     {
-     "goods_no": "7690250",
-     "brand": "노이어",
-     "name": "코듀로이 클래식 테일러드 자켓 (블랙)",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20261103/7690250/7690250_17936734387665_500.jpg",
-     "price": 239430,
-     "normal_price": 298000,
-     "discount": 20,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/7690250?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XBWED5Y1U"
-    },
-    {
      "goods_no": "4384039",
      "brand": "수아레",
      "name": "프렌치 울 트위드 블레이저",
@@ -3362,6 +3351,17 @@
      "discount": 50,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/1597676?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XGQX6KSSL"
+    },
+    {
+     "goods_no": "7690250",
+     "brand": "노이어",
+     "name": "코듀로이 클래식 테일러드 자켓 (블랙)",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20261103/7690250/7690250_17936734387665_500.jpg",
+     "price": 239430,
+     "normal_price": 298000,
+     "discount": 20,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/7690250?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XBWED5Y1U"
     }
    ]
   },
@@ -11592,6 +11592,28 @@
    "order": 31,
    "goods": [
     {
+     "goods_no": "5580954",
+     "brand": "코프위",
+     "name": "컨투어 웜 무스탕 자켓 블랙",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20251013/5580954/5580954_17610961584160_500.jpg",
+     "price": 79000,
+     "normal_price": 249000,
+     "discount": 68,
+     "sold_out": false,
+     "link": "https://www.musinsa.com/products/5580954?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XpgZ8Ju1R"
+    },
+    {
+     "goods_no": "5580965",
+     "brand": "코프위",
+     "name": "컨투어 웜 무스탕 자켓 브라운",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20251013/5580965/5580965_17610961049134_500.jpg",
+     "price": 79000,
+     "normal_price": 249000,
+     "discount": 68,
+     "sold_out": false,
+     "link": "https://www.musinsa.com/products/5580965?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XRT8kXKFQ"
+    },
+    {
      "goods_no": "5546920",
      "brand": "코프위",
      "name": "플라이트 B-3 무스탕 자켓 블랙",
@@ -11612,28 +11634,6 @@
      "discount": 30,
      "sold_out": true,
      "link": "https://www.musinsa.com/products/5546947?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=X6TrV8KGq"
-    },
-    {
-     "goods_no": "5580954",
-     "brand": "코프위",
-     "name": "컨투어 웜 무스탕 자켓 블랙",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20251013/5580954/5580954_17610961584160_500.jpg",
-     "price": 79000,
-     "normal_price": 249000,
-     "discount": 68,
-     "sold_out": true,
-     "link": "https://www.musinsa.com/products/5580954?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XpgZ8Ju1R"
-    },
-    {
-     "goods_no": "5580965",
-     "brand": "코프위",
-     "name": "컨투어 웜 무스탕 자켓 브라운",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20251013/5580965/5580965_17610961049134_500.jpg",
-     "price": 79000,
-     "normal_price": 249000,
-     "discount": 68,
-     "sold_out": true,
-     "link": "https://www.musinsa.com/products/5580965?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XRT8kXKFQ"
     },
     {
      "goods_no": "5580986",
