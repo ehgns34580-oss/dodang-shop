@@ -10327,17 +10327,6 @@
    "order": 42,
    "goods": [
     {
-     "goods_no": "5936937",
-     "brand": "쿠어",
-     "name": "퀼티드 페이크 스웨이드 스윙 탑 자켓 (다크브라운)",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260126/5936937/5936937_17696616947104_500.jpg",
-     "price": 299700,
-     "normal_price": 333000,
-     "discount": 10,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/5936937?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XhARqM6SK"
-    },
-    {
      "goods_no": "5902534",
      "brand": "밀로 아카이브",
      "name": "빈티지 코튼 카페 레이서 자켓 [워시드 카키]",
@@ -10413,6 +10402,17 @@
      "discount": 40,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/3276429?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=X1geHurLF"
+    },
+    {
+     "goods_no": "5936937",
+     "brand": "쿠어",
+     "name": "퀼티드 페이크 스웨이드 스윙 탑 자켓 (다크브라운)",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260126/5936937/5936937_17696616947104_500.jpg",
+     "price": 299700,
+     "normal_price": 333000,
+     "discount": 10,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/5936937?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XhARqM6SK"
     },
     {
      "goods_no": "4141102",
@@ -14534,17 +14534,6 @@
      "link": "https://www.musinsa.com/products/7300275?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XT7CIR8YX"
     },
     {
-     "goods_no": "7311008",
-     "brand": "엔도어",
-     "name": "Sterling Double Long Coat (Gray Bokashi)",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260911/7311008/7311008_17895510567248_500.jpg",
-     "price": 288000,
-     "normal_price": 360000,
-     "discount": 20,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/7311008?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XWC32N9VV"
-    },
-    {
      "goods_no": "7310961",
      "brand": "엔도어",
      "name": "Sterling Double Long Coat (Black)",
@@ -14741,6 +14730,17 @@
      "discount": 30,
      "sold_out": true,
      "link": "https://www.musinsa.com/products/7299337?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XF13VJORY"
+    },
+    {
+     "goods_no": "7311008",
+     "brand": "엔도어",
+     "name": "Sterling Double Long Coat (Gray Bokashi)",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260911/7311008/7311008_17895510567248_500.jpg",
+     "price": 288000,
+     "normal_price": 360000,
+     "discount": 20,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/7311008?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XWC32N9VV"
     },
     {
      "goods_no": "4512998",
@@ -15553,17 +15553,6 @@
      "link": "https://www.musinsa.com/products/2156295?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=Xlx8GMOdS"
     },
     {
-     "goods_no": "7311008",
-     "brand": "엔도어",
-     "name": "Sterling Double Long Coat (Gray Bokashi)",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260911/7311008/7311008_17895510567248_500.jpg",
-     "price": 288000,
-     "normal_price": 360000,
-     "discount": 20,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/7311008?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XWC32N9VV"
-    },
-    {
      "goods_no": "5753157",
      "brand": "노이어",
      "name": "알파카 부클 맥시 코트 (브라운)",
@@ -15584,6 +15573,17 @@
      "discount": 15,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/3685325?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XNf37Ax5l"
+    },
+    {
+     "goods_no": "7311008",
+     "brand": "엔도어",
+     "name": "Sterling Double Long Coat (Gray Bokashi)",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260911/7311008/7311008_17895510567248_500.jpg",
+     "price": 288000,
+     "normal_price": 360000,
+     "discount": 20,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/7311008?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XWC32N9VV"
     }
    ]
   },
