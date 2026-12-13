@@ -1210,5 +1210,13 @@
   "texts": 4,
   "bad": true
  },
- "BdppqtYewE4": {}
+ "BdppqtYewE4": {},
+ "Vg-u7BLFzRc": {
+  "frame": "oar3",
+  "image": "https://i.ytimg.com/vi/Vg-u7BLFzRc/oar3.jpg",
+  "score": 0.574,
+  "mask_ratio": 0.048,
+  "clean_v": 2,
+  "texts": 2
+ }
 }
