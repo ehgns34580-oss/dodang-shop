@@ -54,6 +54,38 @@ def pick_campaign(links):
     return f"https://www.musinsa.com/campaign/{slug}", end
 
 
+LIST = "https://www.musinsa.com/campaign/list"
+BIG = (("무진장", 10), ("블랙프라이데이", 10), ("블프", 10), ("빅세일", 8), ("시즌오프", 5), ("세일", 4))
+
+
+def pick_from_list(items):
+    """무신사 캠페인 목록(제목 + 'YYYY.MM.DD - YYYY.MM.DD')에서 지금 진행 중인 가장 큰 세일을 고름.
+    해외(GitHub 서버)에서도 열리는 페이지라 이걸 먼저 씀."""
+    today = datetime.now(KST).date()
+    best = None
+    for href, text in items:
+        m = re.search(r"musinsa\.com/campaign/([^/?#]+)", href)
+        p = re.search(r"(\d{4})\.(\d{2})\.(\d{2})\s*-\s*(\d{4})\.(\d{2})\.(\d{2})", text)
+        if not m or not p:
+            continue
+        y1, m1, d1, y2, m2, d2 = map(int, p.groups())
+        start, end = datetime(y1, m1, d1, tzinfo=KST), datetime(y2, m2, d2, 23, 59, tzinfo=KST)
+        if not (start.date() <= today <= end.date()):
+            continue
+        sc = sum(w for k, w in BIG if k in text)
+        if re.match(r"\s*(브랜드|캠페인)", text) or "브랜드위크" in text:
+            sc -= 6
+        if sc <= 0:
+            continue
+        sc += (end - start).days / 100  # 동점이면 긴 행사
+        if not best or sc > best[0]:
+            best = (sc, f"https://www.musinsa.com/campaign/{m.group(1)}", end, text)
+    if best:
+        print(f"[events] 캠페인 목록에서 선택: {best[3][:60]}")
+        return best[1], best[2]
+    return None, None
+
+
 def tt(m):
     t = (m.get("content") or {}).get("titleTimer") or {}
     return (t.get("title") or "").strip(), (t.get("subTitle") or "").strip()
@@ -123,16 +155,29 @@ def main():
         page = browser.new_page(locale="ko-KR", viewport={"width": 1280, "height": 2400})
         url, end = FALLBACK, None
         try:
-            page.goto(HOME, wait_until="domcontentloaded", timeout=90000)
+            page.goto(LIST, wait_until="domcontentloaded", timeout=90000)
             page.wait_for_timeout(4000)
-            links = page.eval_on_selector_all(
+            items = page.eval_on_selector_all(
                 "a[href*='/campaign/']",
-                "els => els.map(e => [e.href.split('?')[0], (e.innerText || e.getAttribute('aria-label') || '').trim()])")
-            print(f"[events] 메인 열림: {page.url} · 캠페인 링크 {len(links)}개")
-            found, end = pick_campaign(links)
-            url = found or url
+                "els => els.map(e => [e.href.split('?')[0], (e.innerText || '').replace(/\\s+/g, ' ').trim()])")
+            print(f"[events] 캠페인 목록 열림: {page.url} · {len(items)}개")
+            found, end = pick_from_list(items)
+            if found:
+                url = found
         except Exception as exc:
-            print(f"[events] 메인 열기 실패: {exc}", file=sys.stderr)
+            print(f"[events] 캠페인 목록 열기 실패: {exc}", file=sys.stderr)
+        if url == FALLBACK:  # 목록에서 못 찾았을 때만 메인 배너·메뉴로 (해외에선 메인이 글로벌 사이트로 넘어감)
+            try:
+                page.goto(HOME, wait_until="domcontentloaded", timeout=90000)
+                page.wait_for_timeout(4000)
+                links = page.eval_on_selector_all(
+                    "a[href*='/campaign/']",
+                    "els => els.map(e => [e.href.split('?')[0], (e.innerText || e.getAttribute('aria-label') || '').trim()])")
+                print(f"[events] 메인 열림: {page.url} · 캠페인 링크 {len(links)}개")
+                found, end = pick_campaign(links)
+                url = found or url
+            except Exception as exc:
+                print(f"[events] 메인 열기 실패: {exc}", file=sys.stderr)
         page.on("response", on_response)
         page.goto(url, wait_until="domcontentloaded", timeout=90000)
         page.wait_for_timeout(5000)
