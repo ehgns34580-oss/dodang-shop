@@ -128,6 +128,7 @@ def main():
             links = page.eval_on_selector_all(
                 "a[href*='/campaign/']",
                 "els => els.map(e => [e.href.split('?')[0], (e.innerText || e.getAttribute('aria-label') || '').trim()])")
+            print(f"[events] 메인 열림: {page.url} · 캠페인 링크 {len(links)}개")
             found, end = pick_campaign(links)
             url = found or url
         except Exception as exc:
