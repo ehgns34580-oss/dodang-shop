@@ -2,7 +2,7 @@
  "name": "2026 연말 결산 빅세일",
  "url": "https://www.musinsa.com/campaign/2026seasonoff2",
  "period": "~ 12.17(목) 까지",
- "fetched": "2026-12-13T13:35+00:00",
+ "fetched": "2026-12-13T16:17+00:00",
  "end": "2026-12-17T23:59+09:00",
  "coupons": [
   {
@@ -115,18 +115,18 @@
   {
    "brand": "코오롱스포츠",
    "desc": "최대 20% 할인 + 최대 6만원 쿠폰 + 추가 5% 적립금",
-   "date": "12/14",
+   "date": "오늘 ",
    "time": "오후 07:00",
-   "label": "D-1",
+   "label": "오늘 오후 07:00",
    "image": "https://image.msscdn.net/campaign_service/images/live-commerce/2026/b4e205c2e0a94f56b576d056b54583fe.jpg",
    "link": "https://www.musinsa.com/app/liveshop/campaign/e45a2dd93eb6"
   },
   {
    "brand": "레이브",
    "desc": "FW 26 시즌오프, 최대 50% 할인+30% 쿠폰",
-   "date": "12/14",
+   "date": "오늘 ",
    "time": "오후 08:00",
-   "label": "D-1",
+   "label": "오늘 오후 08:00",
    "image": "https://image.msscdn.net/campaign_service/images/live-commerce/2026/00baac4577ab4f98b90ff320b3fcfff4.jpg",
    "link": "https://www.musinsa.com/app/liveshop/campaign/8730cb47f76a"
   },
@@ -135,7 +135,7 @@
    "desc": "최대 50% 할인 + 최대 30% 쿠폰 & 크리스마스 캡슐 컬렉션 발매",
    "date": "12/15",
    "time": "오후 07:00",
-   "label": "D-2",
+   "label": "D-1",
    "image": "https://image.msscdn.net/campaign_service/images/live-commerce/2026/0f488cd7c17a465dae7a5b86823eecb7.jpg",
    "link": "https://www.musinsa.com/app/liveshop/campaign/e7d5b2a7ac9f"
   },
@@ -144,7 +144,7 @@
    "desc": "Coming Soon",
    "date": "12/15",
    "time": "오후 08:00",
-   "label": "D-2",
+   "label": "D-1",
    "image": "https://image.msscdn.net/campaign_service/images/live-commerce/2026/f97435516fc649a9a7a62f0717d0b469.jpg",
    "link": "https://www.musinsa.com/app/liveshop/campaign/ad99fa159999"
   },
@@ -153,7 +153,7 @@
    "desc": "홀리데이 한정판 대용량 최대 25% 할인 + 최대 25% 쿠폰 with 땡절스",
    "date": "12/16",
    "time": "오후 07:00",
-   "label": "D-3",
+   "label": "D-2",
    "image": "https://image.msscdn.net/campaign_service/images/live-commerce/2026/f95367a8c59249138de623a1a8912bca.jpg",
    "link": "https://www.musinsa.com/app/liveshop/campaign/7f5e5ce05003"
   },
@@ -162,7 +162,7 @@
    "desc": "Coming Soon",
    "date": "12/16",
    "time": "오후 08:00",
-   "label": "D-3",
+   "label": "D-2",
    "image": "https://image.msscdn.net/campaign_service/images/live-commerce/2026/bbca2774ccbe4142a663efda670c7f04.png",
    "link": "https://www.musinsa.com/app/liveshop/campaign/74d09d465ee3"
   },
@@ -236,13 +236,6 @@
    "title": "오프라인 스토어 이슈",
    "sub": "오프라인에서 만나는 브랜드 팝업 & 할인 혜택",
    "tag": "오프라인 스토어 이슈"
-  },
-  {
-   "start": "2026-12-07T11:00:00+09:00",
-   "end": "2026-12-14T00:00:00+09:00",
-   "title": "오프라인 스토어 혜택",
-   "sub": "구매 인증 선물부터 할인 쿠폰, 체크인 리워드까지",
-   "tag": "오프라인 스토어 혜택"
   }
  ]
 }
