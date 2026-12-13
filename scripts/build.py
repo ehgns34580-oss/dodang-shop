@@ -4,7 +4,8 @@
 import json
 import shutil
 import sys
-from datetime import datetime
+import re
+from datetime import date, datetime, timedelta, timezone
 from html import escape as e
 from pathlib import Path
 
@@ -15,15 +16,57 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "site"
 C = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
 SHOP = C["curator_shop_url"]
-NAV_EVENT = False  # 무신사 행사(무진장 등) 진행 중이면 메뉴 맨 앞에 '블프 혜택' 추가
-NAV = [("sale", "블프 혜택"), ("coordi", "코디"), ("rank", "랭킹"), ("collections", "모음집"), ("shorts", "SHORTS"), ("videos", "VIDEO"), ("products", "ITEMS")]
+NAV_EVENT = ""  # 무신사 큰 행사(무진장·결산 빅세일 등) 진행 중이면 메뉴 맨 앞에 행사 이름 메뉴 추가
+
+
+def event_short(name):
+    """행사 이름 → 메뉴용 짧은 이름. '2026 연말 결산 빅세일' → '결산 빅세일'"""
+    if "블랙프라이데이" in name or "블프" in name:
+        return "블프 혜택"
+    if "무진장" in name:
+        return "무진장 혜택"
+    words = [w for w in re.split(r"\s+", name) if w and not re.fullmatch(r"[\d'’]+", w)]
+    return " ".join(words[-2:]) if words else "세일 혜택"
+
+
+def event_over(ev):
+    """기간 끝 날짜가 지났으면 True (한국 시간 기준). 기간 정보가 없으면 받아온 지 3일 지나면 끝난 걸로 봄."""
+    now = datetime.now(timezone(timedelta(hours=9)))
+    if ev.get("end"):
+        try:
+            return now > datetime.fromisoformat(ev["end"])
+        except ValueError:
+            pass
+    m = re.findall(r"(\d{1,2})\.(\d{1,2})\(", ev.get("period") or "")
+    if m:
+        mon, day = int(m[-1][0]), int(m[-1][1])
+        year = now.year - (1 if mon == 12 and now.month == 1 else 0)
+        return now.date() > date(year, mon, day)
+    try:
+        return now - datetime.fromisoformat(ev["fetched"]) > timedelta(days=3)
+    except Exception:
+        return True
+
+
+def live_upcoming(l):
+    """라이브 날짜(예: 12/14)가 오늘 이전이면 빼기"""
+    m = re.match(r"(\d{1,2})/(\d{1,2})", l.get("date") or "")
+    if not m:
+        return True
+    now = datetime.now(timezone(timedelta(hours=9))).date()
+    mon, day = int(m.group(1)), int(m.group(2))
+    year = now.year + (1 if mon == 1 and now.month == 12 else 0)
+    return date(year, mon, day) >= now
+NAV = [("sale", "세일 혜택"), ("coordi", "코디"), ("rank", "랭킹"), ("collections", "모음집"), ("shorts", "SHORTS"), ("videos", "VIDEO"), ("products", "ITEMS")]
 
 
 def nav_html(root, active):
     out = []
     for key, label in NAV:
-        if key == "sale" and not NAV_EVENT:
-            continue
+        if key == "sale":
+            if not NAV_EVENT:
+                continue
+            label = NAV_EVENT
         cls = " ".join(c for c in ("hot" if key == "sale" else "", "on" if key == active else "") if c)
         attr = (f' class="{cls}"' if cls else "") + (' aria-current="page"' if key == active else "")
         out.append(f'<a{attr} href="{root}{key}.html">{label}</a>')
@@ -320,9 +363,12 @@ def build_extra(videos, cat):
             if not g.get("sold_out"):
                 curated_brands.setdefault(g["brand"], {})[g["goods_no"]] = g
 
-    # ---- 블프/무진장 혜택
-    if ev and (ev.get("lives") or ev.get("brand_days") or ev.get("coupons")):
-        NAV_EVENT = True
+    # ---- 지금 진행 중인 무신사 큰 행사 혜택 (무진장·결산 빅세일 등, events.py 가 매번 새로 찾음)
+    if ev:
+        ev = {**ev, "lives": [l for l in ev.get("lives", []) if live_upcoming(l)]}
+    if ev and not event_over(ev) and (ev.get("lives") or ev.get("brand_days") or ev.get("coupons")):
+        short = event_short(ev.get("name") or "")
+        NAV_EVENT = short
         parts = []
         cards = [f'<div class="bcard coupon"><span class="tag">쿠폰</span><b>{e(c["name"] or c["title"])}</b><p>{e(c["sub"])}</p></div>' for c in ev.get("coupons", [])]
         cards += [f'<div class="bcard"><span class="tag">{e(b["tag"])}</span><b>{e(b["title"])}</b>' + (f'<p>{e(b["sub"])}</p>' if b["sub"] else "") + "</div>" for b in ev.get("benefits", [])]
@@ -333,6 +379,9 @@ def build_extra(videos, cat):
         for bd in ev.get("brand_days", []):
             blocks = []
             for tab in bd["tabs"]:
+                # 브랜드 설명·라벨·도댕 추천 상품이 하나도 없으면 단순 메뉴 링크 모음이라 건너뜀
+                if not any(b["desc"] or b["label"] or curated_brands.get(b["name"]) for b in tab["brands"]):
+                    continue
                 rows = []
                 for b in tab["brands"]:
                     mine = list(curated_brands.get(b["name"], {}).values())[:4]
@@ -340,14 +389,15 @@ def build_extra(videos, cat):
                     rows.append(f'''<div class="brow"><div class="bhead"><b>{e(b["name"])}</b>{labels}<span>{e(b["desc"])}</span></div>
 {('<p class="bpick">도댕 큐레이터샵에 담긴 ' + e(b["name"]) + ' 상품</p>' + product_grid([goods_item(g) for g in mine], note=False)) if mine else ""}</div>''')
                 blocks.append(f'<div class="btab"><h3>{e(tab["name"])}</h3>{"".join(rows)}</div>')
-            parts.append(section("기간별 참여 브랜드 · 도댕 추천 상품까지", e(bd["title"]), "".join(blocks)))
-        sale_curs = [c for c in cat.curations if any(k in c["title"] for k in ("블프", "무진장", "특가", "세일"))]
+            if blocks:
+                parts.append(section("기간별 참여 브랜드 · 도댕 추천 상품까지", e(bd["title"]), "".join(blocks)))
+        sale_curs = [c for c in cat.curations if any(k in c["title"] for k in ("블프", "무진장", "특가", "세일", "결산", "시즌오프"))]
         if sale_curs:
-            parts.append(section("도댕이 블프용으로 따로 모은", "블프 큐레이션", collection_grid(cat, sale_curs)))
-        head = f'''<div class="ehero"><p>{e(ev.get("period", ""))}</p><h1>{e(ev.get("name") or "무신사 무진장")}</h1>
-<p>쿠폰, 라이브, 브랜드데이를 한 페이지에 정리했어요. 하루 몇 번씩 자동으로 업데이트돼요.</p>
+            parts.append(section("도댕이 세일용으로 따로 모은", "세일 큐레이션", collection_grid(cat, sale_curs)))
+        head = f'''<div class="ehero"><p>{e(ev.get("period", ""))}</p><h1>{e(ev.get("name") or "무신사 세일")}</h1>
+<p>쿠폰, 라이브 특가, 이벤트를 한 페이지에 정리했어요. 지금 진행 중인 무신사 행사로 하루 여러 번 자동 업데이트돼요.</p>
 <div class="hero-cta">{ext(ev.get("url") or "https://www.musinsa.com", "무신사 행사 페이지 ↗", "btn light")}{ext(SHOP, "도댕 큐레이터샵 ↗", "btn ghost-light")}</div></div>'''
-        write("sale.html", page(f"블프 혜택 정리 | {C['site_title']}", head + "".join(parts), "", desc=f"{ev.get('name', '무신사 무진장')} 쿠폰·라이브·브랜드데이 한눈에 정리", active="sale"))
+        write("sale.html", page(f"{ev.get('name') or short} 혜택 정리 | {C['site_title']}", head + "".join(parts), "", desc=f"{ev.get('name') or short} 쿠폰·라이브 특가·이벤트 한눈에 정리", active="sale"))
 
     # ---- 랭킹
     pop = [goods_item(g) for g in cat.popular if g.get("price")]
@@ -414,7 +464,7 @@ def build():
     sale_bar = ""
     if NAV_EVENT:
         nxt = ev.get("lives", [])[:1]
-        sale_bar = (f'<a class="salebar" href="sale.html"><b>{e(ev.get("name") or "무진장")}</b><span>{e(ev.get("period", ""))}'
+        sale_bar = (f'<a class="salebar" href="sale.html"><b>{e(ev.get("name") or NAV_EVENT)}</b><span>{e(ev.get("period", ""))}'
                     + (f' · 다음 라이브 {e(nxt[0]["date"])} {e(nxt[0]["time"])} {e(nxt[0]["brand"])}' if nxt else "") + "</span><em>혜택 정리 보기 →</em></a>")
     body = f'''
 {sale_bar}
