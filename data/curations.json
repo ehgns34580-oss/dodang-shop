@@ -1603,17 +1603,6 @@
      "link": "https://www.musinsa.com/products/4512999?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XgyrlePhl"
     },
     {
-     "goods_no": "1115974",
-     "brand": "인사일런스",
-     "name": "캐시미어 더블 롱 코트 BLACK",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20190812/1115974/1115974_17586915131267_500.jpg",
-     "price": 223200,
-     "normal_price": 310000,
-     "discount": 28,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/1115974?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XbHwnGRWG"
-    },
-    {
      "goods_no": "5763826",
      "brand": "노이어",
      "name": "알파카 트윌 더블 브레스티드 코트 (브라운)",
@@ -1689,6 +1678,17 @@
      "discount": 10,
      "sold_out": true,
      "link": "https://www.musinsa.com/products/4512998?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XlqhJPD2D"
+    },
+    {
+     "goods_no": "1115974",
+     "brand": "인사일런스",
+     "name": "캐시미어 더블 롱 코트 BLACK",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20190812/1115974/1115974_17586915131267_500.jpg",
+     "price": 223200,
+     "normal_price": 310000,
+     "discount": 28,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/1115974?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XbHwnGRWG"
     },
     {
      "goods_no": "879625",
