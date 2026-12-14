@@ -555,9 +555,9 @@
      "brand": "무신사 스탠다드",
      "name": "[시티 레저] 후디드 라이트 다운 재킷 [블랙]",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20240822/4356794/4356794_17890558965193_500.jpg",
-     "price": 109900,
+     "price": 98890,
      "normal_price": 109900,
-     "discount": 0,
+     "discount": 10,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/4356794?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XACGA51IG"
     },
@@ -2158,17 +2158,6 @@
      "link": "https://www.musinsa.com/products/2178231?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=X4NTR263D"
     },
     {
-     "goods_no": "7034035",
-     "brand": "엘무드",
-     "name": "블라크 하이넥 코트 블랙",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260810/7034035/7034035_17967851477233_500.jpg",
-     "price": 432000,
-     "normal_price": 480000,
-     "discount": 10,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/7034035?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XK1LGIM0O"
-    },
-    {
      "goods_no": "5573011",
      "brand": "비슬로우",
      "name": "OVERSIZED HERRINGBONE ALPACA BALMACAAN COAT CHARCOAL HERRINGBONE",
@@ -2299,6 +2288,17 @@
      "discount": 45,
      "sold_out": true,
      "link": "https://www.musinsa.com/products/4342694?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XQ592JKJ9"
+    },
+    {
+     "goods_no": "7034035",
+     "brand": "엘무드",
+     "name": "블라크 하이넥 코트 블랙",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260810/7034035/7034035_17967851477233_500.jpg",
+     "price": 432000,
+     "normal_price": 480000,
+     "discount": 10,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/7034035?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XK1LGIM0O"
     },
     {
      "goods_no": "7390715",
@@ -2585,9 +2585,9 @@
      "brand": "무신사 스탠다드",
      "name": "[시티 레저] 후디드 라이트 다운 재킷 [블랙]",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20240822/4356794/4356794_17890558965193_500.jpg",
-     "price": 109900,
+     "price": 98890,
      "normal_price": 109900,
-     "discount": 0,
+     "discount": 10,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/4356794?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XACGA51IG"
     },
@@ -2706,9 +2706,9 @@
      "brand": "무신사 스탠다드",
      "name": "[시티 레저] 후디드 라이트 다운 재킷 [스톤 화이트]",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250527/5148062/5148062_17890954956308_500.jpg",
-     "price": 109900,
+     "price": 98890,
      "normal_price": 109900,
-     "discount": 0,
+     "discount": 10,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/5148062?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XDEI5RSXI"
     },
@@ -5143,6 +5143,17 @@
      "link": "https://www.musinsa.com/products/1552753?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XpVaCFGxM"
     },
     {
+     "goods_no": "2261213",
+     "brand": "모드나인",
+     "name": "Blue Stardust - MOD1w",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20211208/2261213/2261213_1_500.jpg",
+     "price": 108000,
+     "normal_price": 135000,
+     "discount": 20,
+     "sold_out": false,
+     "link": "https://www.musinsa.com/products/2261213?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XPPfNJ1wA"
+    },
+    {
      "goods_no": "4695443",
      "brand": "아워데이즈",
      "name": "리버티 와이드 데님 팬츠 [5COLORS]",
@@ -5295,17 +5306,6 @@
      "discount": 5,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/4747233?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XTmT6d9Bq"
-    },
-    {
-     "goods_no": "2261213",
-     "brand": "모드나인",
-     "name": "Blue Stardust - MOD1w",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20211208/2261213/2261213_1_500.jpg",
-     "price": 108000,
-     "normal_price": 135000,
-     "discount": 20,
-     "sold_out": true,
-     "link": "https://www.musinsa.com/products/2261213?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XPPfNJ1wA"
     },
     {
      "goods_no": "2725611",
@@ -5559,9 +5559,9 @@
      "brand": "덴메이드",
      "name": "DEN0861 Selvedge Wide Fit (Mid Indigo)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20210315/1844467/1844467_17182597173079_500.jpg",
-     "price": 94910,
+     "price": 80120,
      "normal_price": 126000,
-     "discount": 25,
+     "discount": 36,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/1844467?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XUT1y6ynv"
     },
@@ -6011,6 +6011,17 @@
      "link": "https://www.musinsa.com/products/6719690?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XJ6H2WYZ8"
     },
     {
+     "goods_no": "7219358",
+     "brand": "아웃스탠딩",
+     "name": "JAPANESE URAKE JERSEY TUBULAR SWEAT_3%MELANGE GRAY",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260901/7219358/7219358_17893002736135_500.jpg",
+     "price": 88200,
+     "normal_price": 98000,
+     "discount": 10,
+     "sold_out": false,
+     "link": "https://www.musinsa.com/products/7219358?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=X709NOPU1"
+    },
+    {
      "goods_no": "7462900",
      "brand": "247시리즈",
      "name": "POLARTEC 플리스 크루넥 DARK NAVY",
@@ -6020,17 +6031,6 @@
      "discount": 19,
      "sold_out": true,
      "link": "https://www.musinsa.com/products/7462900?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XOC2BAK2R"
-    },
-    {
-     "goods_no": "7219358",
-     "brand": "아웃스탠딩",
-     "name": "JAPANESE URAKE JERSEY TUBULAR SWEAT_3%MELANGE GRAY",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260901/7219358/7219358_17893002736135_500.jpg",
-     "price": 88200,
-     "normal_price": 98000,
-     "discount": 10,
-     "sold_out": true,
-     "link": "https://www.musinsa.com/products/7219358?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=X709NOPU1"
     }
    ]
   },
@@ -7255,6 +7255,17 @@
      "link": "https://www.musinsa.com/products/7544361?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XQVIKDJW9"
     },
     {
+     "goods_no": "4693991",
+     "brand": "모드나인",
+     "name": "Black Soul - MOD7",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250102/4693991/4693991_17357955091993_500.jpg",
+     "price": 158000,
+     "normal_price": 158000,
+     "discount": 0,
+     "sold_out": false,
+     "link": "https://www.musinsa.com/products/4693991?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XCK77E5C4"
+    },
+    {
      "goods_no": "4450419",
      "brand": "편마",
      "name": "Merino Wool 100 Round Neck Knit - (6 Color)",
@@ -7286,17 +7297,6 @@
      "discount": 20,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/7360112?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XQM1WCRHQ"
-    },
-    {
-     "goods_no": "4693991",
-     "brand": "모드나인",
-     "name": "Black Soul - MOD7",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250102/4693991/4693991_17357955091993_500.jpg",
-     "price": 158000,
-     "normal_price": 158000,
-     "discount": 0,
-     "sold_out": true,
-     "link": "https://www.musinsa.com/products/4693991?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XCK77E5C4"
     }
    ]
   },

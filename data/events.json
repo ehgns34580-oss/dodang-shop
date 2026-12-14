@@ -2,7 +2,7 @@
  "name": "2026 연말 결산 빅세일",
  "url": "https://www.musinsa.com/campaign/2026seasonoff2",
  "period": "~ 12.17(목) 까지",
- "fetched": "2026-12-14T08:33+00:00",
+ "fetched": "2026-12-14T11:01+00:00",
  "end": "2026-12-17T23:59+09:00",
  "coupons": [
   {
@@ -107,22 +107,22 @@
  ],
  "lives": [
   {
-   "brand": "코오롱스포츠",
-   "desc": "최대 20% 할인 + 최대 6만원 쿠폰 + 5% 장쿠 +  추가 5% 적립금",
-   "date": "오늘 ",
-   "time": "오후 07:00",
-   "label": "오늘 오후 07:00",
-   "image": "https://image.msscdn.net/campaign_service/images/live-commerce/2026/b4e205c2e0a94f56b576d056b54583fe.jpg",
-   "link": "https://www.musinsa.com/app/liveshop/campaign/e45a2dd93eb6"
-  },
-  {
    "brand": "레이브",
    "desc": "FW 26 시즌오프, 최대 50% 할인+30% 쿠폰",
    "date": "오늘 ",
    "time": "오후 08:00",
-   "label": "오늘 오후 08:00",
+   "label": "라이브",
    "image": "https://image.msscdn.net/campaign_service/images/live-commerce/2026/00baac4577ab4f98b90ff320b3fcfff4.jpg",
-   "link": "https://www.musinsa.com/app/liveshop/campaign/8730cb47f76a"
+   "link": "https://www.musinsa.com/app/liveshop/views/8730cb47f76a"
+  },
+  {
+   "brand": "코오롱스포츠",
+   "desc": "최대 20% 할인 + 최대 6만원 쿠폰 + 5% 장쿠 +  추가 5% 적립금",
+   "date": "오늘 ",
+   "time": "오후 07:00",
+   "label": "라이브",
+   "image": "https://image.msscdn.net/campaign_service/images/live-commerce/2026/b4e205c2e0a94f56b576d056b54583fe.jpg",
+   "link": "https://www.musinsa.com/app/liveshop/views/e45a2dd93eb6"
   },
   {
    "brand": "스컬프터",
