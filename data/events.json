@@ -2,12 +2,12 @@
  "name": "2026 연말 결산 빅세일",
  "url": "https://www.musinsa.com/campaign/2026seasonoff2",
  "period": "~ 12.17(목) 까지",
- "fetched": "2026-12-14T01:52+00:00",
+ "fetched": "2026-12-14T04:59+00:00",
  "end": "2026-12-17T23:59+09:00",
  "coupons": [
   {
-   "start": "2026-12-11T11:00:00+09:00",
-   "end": "2026-12-14T11:00:00+09:00",
+   "start": "2026-12-14T11:00:00+09:00",
+   "end": "2026-12-17T11:00:00+09:00",
    "title": "선착순 30% 쿠폰",
    "name": "선착순 30% 쿠폰",
    "sub": ""
@@ -65,28 +65,22 @@
        "image": "https://image.msscdn.net/thumbnails/ocmp/contents/content/file_1796197263147_0ae09d341daa.jpg"
       },
       {
-       "name": "디스커버리 익스페디션 무신사 에디션",
-       "desc": "",
-       "label": "",
-       "image": "https://image.msscdn.net/thumbnails/ocmp/contents/content/file_1796358907328_334477e9166e.jpg"
-      },
-      {
        "name": "연말 결산 베스트 주얼리",
        "desc": "",
        "label": "",
        "image": "https://image.msscdn.net/thumbnails/ocmp/contents/content/file_1796197282153_569e6b9ff17e.jpg"
       },
       {
-       "name": "연말 결산 빅세일 방한 잡화 모음",
-       "desc": "",
-       "label": "",
-       "image": "https://image.msscdn.net/thumbnails/ocmp/contents/content/file_1796358958033_089fdba75086.jpg"
-      },
-      {
        "name": "언더웨어 연말결산 빅세일",
        "desc": "",
        "label": "",
        "image": "https://image.msscdn.net/thumbnails/ocmp/contents/content/file_1796197267253_232c8b91d738.jpg"
+      },
+      {
+       "name": "연말 결산 빅세일 베스트 모자 모음",
+       "desc": "",
+       "label": "",
+       "image": "https://image.msscdn.net/thumbnails/ocmp/contents/content/file_1796197273589_18db650ec35d.jpg"
       },
       {
        "name": "연말 결산 빅세일 할인율별 겨울 특가",
@@ -114,7 +108,7 @@
  "lives": [
   {
    "brand": "코오롱스포츠",
-   "desc": "최대 20% 할인 + 최대 6만원 쿠폰 + 추가 5% 적립금",
+   "desc": "최대 20% 할인 + 최대 6만원 쿠폰 + 5% 장쿠 +  추가 5% 적립금",
    "date": "오늘 ",
    "time": "오후 07:00",
    "label": "오늘 오후 07:00",
