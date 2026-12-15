@@ -2183,7 +2183,7 @@
      "goods_no": "2594255",
      "brand": "데꼬로소",
      "name": "마엘 로브 롱 코트 [블랙]",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20220531/2594255/2594255_17593717886496_500.jpg",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20220531/2594255/2594255_17972968641961_500.jpg",
      "price": 148000,
      "normal_price": 400000,
      "discount": 63,
@@ -10560,6 +10560,17 @@
      "link": "https://www.musinsa.com/products/4738434?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XvwfGrong"
     },
     {
+     "goods_no": "5993158",
+     "brand": "인사일런스",
+     "name": "프렌치 워크 자켓 FADED CHARCOAL",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260206/5993158/5993158_17708703046580_500.jpg",
+     "price": 127440,
+     "normal_price": 177000,
+     "discount": 28,
+     "sold_out": false,
+     "link": "https://www.musinsa.com/products/5993158?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=X9oh8iute"
+    },
+    {
      "goods_no": "5902534",
      "brand": "밀로 아카이브",
      "name": "빈티지 코튼 카페 레이서 자켓 [워시드 카키]",
@@ -10624,17 +10635,6 @@
      "discount": 0,
      "sold_out": true,
      "link": "https://www.musinsa.com/products/6035995?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XDWfATDkv"
-    },
-    {
-     "goods_no": "5993158",
-     "brand": "인사일런스",
-     "name": "프렌치 워크 자켓 FADED CHARCOAL",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260206/5993158/5993158_17708703046580_500.jpg",
-     "price": 127440,
-     "normal_price": 177000,
-     "discount": 28,
-     "sold_out": true,
-     "link": "https://www.musinsa.com/products/5993158?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=X9oh8iute"
     }
    ]
   },
@@ -11290,17 +11290,6 @@
      "link": "https://www.musinsa.com/products/5993154?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XkuR6ommz"
     },
     {
-     "goods_no": "5940914",
-     "brand": "쿠어",
-     "name": "오가닉 코튼 워시드 MK-3 점퍼 (워시드그레이)",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260127/5940914/5940914_17696611829046_500.jpg",
-     "price": 269100,
-     "normal_price": 299000,
-     "discount": 10,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/5940914?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=X2kED5c8H"
-    },
-    {
      "goods_no": "4761007",
      "brand": "노이어",
      "name": "울 집업 크롭 자켓 (브라운)",
@@ -11332,6 +11321,17 @@
      "discount": 36,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/4738434?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XvwfGrong"
+    },
+    {
+     "goods_no": "5940914",
+     "brand": "쿠어",
+     "name": "오가닉 코튼 워시드 MK-3 점퍼 (워시드그레이)",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260127/5940914/5940914_17696611829046_500.jpg",
+     "price": 269100,
+     "normal_price": 299000,
+     "discount": 10,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/5940914?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=X2kED5c8H"
     },
     {
      "goods_no": "4754506",
@@ -13971,7 +13971,7 @@
      "goods_no": "2594255",
      "brand": "데꼬로소",
      "name": "마엘 로브 롱 코트 [블랙]",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20220531/2594255/2594255_17593717886496_500.jpg",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20220531/2594255/2594255_17972968641961_500.jpg",
      "price": 148000,
      "normal_price": 400000,
      "discount": 63,
