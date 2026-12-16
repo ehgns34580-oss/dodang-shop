@@ -2,7 +2,7 @@
  "name": "2026 연말 결산 빅세일",
  "url": "https://www.musinsa.com/campaign/2026seasonoff2",
  "period": "~ 12.28(월) 까지",
- "fetched": "2026-12-16T13:03+00:00",
+ "fetched": "2026-12-16T15:50+00:00",
  "end": "2026-12-28T23:59+09:00",
  "coupons": [
   {
@@ -107,24 +107,6 @@
  ],
  "lives": [
   {
-   "brand": "브룩스 브라더스",
-   "desc": "시즌오프 최대 60% 할인 + 20% 쿠폰",
-   "date": "오늘 ",
-   "time": "오후 08:00",
-   "label": "라이브 종료",
-   "image": "https://image.msscdn.net/campaign_service/images/live-commerce/2026/d447c0ac9e664fc08ba5b6cc225b2610.jpg",
-   "link": "https://www.musinsa.com/app/liveshop/views/74d09d465ee3"
-  },
-  {
-   "brand": "에스트라",
-   "desc": "홀리데이 한정판 대용량 최대 25% 할인 + 최대 25% 쿠폰 with 땡절스",
-   "date": "오늘 ",
-   "time": "오후 07:00",
-   "label": "라이브 종료",
-   "image": "https://image.msscdn.net/campaign_service/images/live-commerce/2026/f95367a8c59249138de623a1a8912bca.jpg",
-   "link": "https://www.musinsa.com/app/liveshop/views/7f5e5ce05003"
-  },
-  {
    "brand": "에스쁘아",
    "desc": "그레이 그레이프 컬렉션 단독 선공개 최대 50% 할인 + 20% 쿠폰 with 이노마",
    "date": "라이브 종료",
@@ -186,6 +168,24 @@
    "label": "라이브 종료",
    "image": "https://image.msscdn.net/campaign_service/images/live-commerce/2026/1975f4a66e5b4fa892e9c9694e4cd747.jpg",
    "link": "https://www.musinsa.com/app/liveshop/views/ad99fa159999"
+  },
+  {
+   "brand": "에스트라",
+   "desc": "홀리데이 한정판 대용량 최대 25% 할인 + 최대 25% 쿠폰 with 땡절스",
+   "date": "라이브 종료",
+   "time": "",
+   "label": "라이브 종료",
+   "image": "https://image.msscdn.net/campaign_service/images/live-commerce/2026/f95367a8c59249138de623a1a8912bca.jpg",
+   "link": "https://www.musinsa.com/app/liveshop/views/7f5e5ce05003"
+  },
+  {
+   "brand": "브룩스 브라더스",
+   "desc": "시즌오프 최대 60% 할인 + 20% 쿠폰",
+   "date": "라이브 종료",
+   "time": "",
+   "label": "라이브 종료",
+   "image": "https://image.msscdn.net/campaign_service/images/live-commerce/2026/d447c0ac9e664fc08ba5b6cc225b2610.jpg",
+   "link": "https://www.musinsa.com/app/liveshop/views/74d09d465ee3"
   }
  ],
  "benefits": [
