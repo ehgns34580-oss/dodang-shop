@@ -2,7 +2,7 @@
  "name": "2026 연말 결산 빅세일",
  "url": "https://www.musinsa.com/campaign/2026seasonoff2",
  "period": "~ 12.28(월) 까지",
- "fetched": "2026-12-16T07:05+00:00",
+ "fetched": "2026-12-16T09:59+00:00",
  "end": "2026-12-28T23:59+09:00",
  "coupons": [
   {
@@ -105,15 +105,90 @@
    ]
   }
  ],
- "lives": [],
- "benefits": [
+ "lives": [
   {
-   "start": "2026-12-07T11:00:00+09:00",
-   "end": "2026-12-17T11:00:00+09:00",
-   "title": "50% 이상 타임특가",
-   "sub": "올해 눈여겨본 그 아이템, 반값 특가",
-   "tag": "50% 이상 타임특가"
+   "brand": "에스트라",
+   "desc": "홀리데이 한정판 대용량 최대 25% 할인 + 최대 25% 쿠폰 with 땡절스",
+   "date": "오늘 ",
+   "time": "오후 07:00",
+   "label": "오늘 오후 07:00",
+   "image": "https://image.msscdn.net/campaign_service/images/live-commerce/2026/f95367a8c59249138de623a1a8912bca.jpg",
+   "link": "https://www.musinsa.com/app/liveshop/campaign/7f5e5ce05003"
   },
+  {
+   "brand": "브룩스 브라더스",
+   "desc": "시즌오프 최대 60% 할인 + 20% 쿠폰",
+   "date": "오늘 ",
+   "time": "오후 08:00",
+   "label": "오늘 오후 08:00",
+   "image": "https://image.msscdn.net/campaign_service/images/live-commerce/2026/d447c0ac9e664fc08ba5b6cc225b2610.jpg",
+   "link": "https://www.musinsa.com/app/liveshop/campaign/74d09d465ee3"
+  },
+  {
+   "brand": "에스쁘아",
+   "desc": "그레이 그레이프 컬렉션 단독 선공개 최대 50% 할인 + 20% 쿠폰 with 이노마",
+   "date": "라이브 종료",
+   "time": "",
+   "label": "라이브 종료",
+   "image": "https://image.msscdn.net/campaign_service/images/live-commerce/2026/4b2470ee681b43f1819723eb3761c44a.jpg",
+   "link": "https://www.musinsa.com/app/liveshop/views/2058976d2acc"
+  },
+  {
+   "brand": "비헤비어",
+   "desc": "선 시즌오프 최대 30% 할인 + 10% 쿠폰",
+   "date": "라이브 종료",
+   "time": "",
+   "label": "라이브 종료",
+   "image": "https://image.msscdn.net/campaign_service/images/live-commerce/2026/2e1a092f04754915a329de72440b0713.jpg",
+   "link": "https://www.musinsa.com/app/liveshop/views/7220fd6de56d"
+  },
+  {
+   "brand": "이아",
+   "desc": "인기 코트 컬렉션 최대 30% 쿠폰 + 선착순 캐시미어 니트 스카프",
+   "date": "라이브 종료",
+   "time": "",
+   "label": "라이브 종료",
+   "image": "https://image.msscdn.net/campaign_service/images/live-commerce/2026/27ba493dd2064cb395150d09320d6c87.jpg",
+   "link": "https://www.musinsa.com/app/liveshop/views/14d273cacfb2"
+  },
+  {
+   "brand": "코오롱스포츠",
+   "desc": "최대 20% 할인 + 최대 6만원 쿠폰 + 5% 장쿠 +  추가 5% 적립금",
+   "date": "라이브 종료",
+   "time": "",
+   "label": "라이브 종료",
+   "image": "https://image.msscdn.net/campaign_service/images/live-commerce/2026/b4e205c2e0a94f56b576d056b54583fe.jpg",
+   "link": "https://www.musinsa.com/app/liveshop/views/e45a2dd93eb6"
+  },
+  {
+   "brand": "레이브",
+   "desc": "FW 26 시즌오프, 최대 50% 할인+30% 쿠폰",
+   "date": "라이브 종료",
+   "time": "",
+   "label": "라이브 종료",
+   "image": "https://image.msscdn.net/campaign_service/images/live-commerce/2026/00baac4577ab4f98b90ff320b3fcfff4.jpg",
+   "link": "https://www.musinsa.com/app/liveshop/views/8730cb47f76a"
+  },
+  {
+   "brand": "스컬프터",
+   "desc": "최대 50% 할인 + 최대 30% 쿠폰 & 크리스마스 캡슐 컬렉션 발매",
+   "date": "라이브 종료",
+   "time": "",
+   "label": "라이브 종료",
+   "image": "https://image.msscdn.net/campaign_service/images/live-commerce/2026/0f488cd7c17a465dae7a5b86823eecb7.jpg",
+   "link": "https://www.musinsa.com/app/liveshop/views/e7d5b2a7ac9f"
+  },
+  {
+   "brand": "엘무드",
+   "desc": "최대 66% 할인 + 15% 쿠폰 + 장바구니 쿠폰! 굿바이 2026 특집",
+   "date": "라이브 종료",
+   "time": "",
+   "label": "라이브 종료",
+   "image": "https://image.msscdn.net/campaign_service/images/live-commerce/2026/1975f4a66e5b4fa892e9c9694e4cd747.jpg",
+   "link": "https://www.musinsa.com/app/liveshop/views/ad99fa159999"
+  }
+ ],
+ "benefits": [
   {
    "start": "2026-12-07T11:00:00+09:00",
    "end": "2026-12-28T11:00:00+09:00",
@@ -123,7 +198,7 @@
   },
   {
    "start": "2026-12-07T11:00:00+09:00",
-   "end": "2026-12-18T00:00:00+09:00",
+   "end": "2026-12-17T11:00:00+09:00",
    "title": "시그니처 랭킹 리포트",
    "sub": "무신사 무진장에서 인기 있었던 시그니처 아이템 한눈에 보기",
    "tag": "리포트"
