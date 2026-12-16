@@ -1218,5 +1218,13 @@
   "mask_ratio": 0.048,
   "clean_v": 2,
   "texts": 2
+ },
+ "Pf6CktHW98A": {
+  "frame": "oar2",
+  "image": "https://i.ytimg.com/vi/Pf6CktHW98A/oar2.jpg",
+  "score": 0.615,
+  "mask_ratio": 0.03,
+  "clean_v": 2,
+  "texts": 1
  }
 }
