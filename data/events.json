@@ -2,17 +2,9 @@
  "name": "2026 연말 결산 빅세일",
  "url": "https://www.musinsa.com/campaign/2026seasonoff2",
  "period": "~ 12.28(월) 까지",
- "fetched": "2026-12-17T01:06+00:00",
+ "fetched": "2026-12-17T03:50+00:00",
  "end": "2026-12-28T23:59+09:00",
- "coupons": [
-  {
-   "start": "2026-12-14T11:00:00+09:00",
-   "end": "2026-12-17T11:00:00+09:00",
-   "title": "선착순 30% 쿠폰",
-   "name": "선착순 30% 쿠폰",
-   "sub": ""
-  }
- ],
+ "coupons": [],
  "brand_days": [
   {
    "start": "2026-12-07T11:00:00+09:00",
@@ -49,145 +41,9 @@
      ]
     }
    ]
-  },
-  {
-   "start": "2026-12-07T11:00:00+09:00",
-   "end": "2026-12-28T11:00:00+09:00",
-   "title": "이슈 더 보기",
-   "tabs": [
-    {
-     "name": "",
-     "brands": [
-      {
-       "name": "여성 스포츠 모음전",
-       "desc": "",
-       "label": "",
-       "image": "https://image.msscdn.net/thumbnails/ocmp/contents/content/file_1796197263147_0ae09d341daa.jpg"
-      },
-      {
-       "name": "연말 결산 베스트 주얼리",
-       "desc": "",
-       "label": "",
-       "image": "https://image.msscdn.net/thumbnails/ocmp/contents/content/file_1796197282153_569e6b9ff17e.jpg"
-      },
-      {
-       "name": "언더웨어 연말결산 빅세일",
-       "desc": "",
-       "label": "",
-       "image": "https://image.msscdn.net/thumbnails/ocmp/contents/content/file_1796197267253_232c8b91d738.jpg"
-      },
-      {
-       "name": "연말 결산 빅세일 베스트 모자 모음",
-       "desc": "",
-       "label": "",
-       "image": "https://image.msscdn.net/thumbnails/ocmp/contents/content/file_1796197273589_18db650ec35d.jpg"
-      },
-      {
-       "name": "연말 결산 빅세일 할인율별 겨울 특가",
-       "desc": "",
-       "label": "",
-       "image": "https://image.msscdn.net/thumbnails/ocmp/contents/content/file_1796358916527_6810b14d6ace.jpg"
-      },
-      {
-       "name": "올해를 빛낸 브랜드 마지막 특가 혜택",
-       "desc": "",
-       "label": "",
-       "image": "https://image.msscdn.net/thumbnails/ocmp/contents/content/file_1796366755701_21a4883393ea.jpg"
-      },
-      {
-       "name": "룰루레몬 이어 엔드 세일",
-       "desc": "",
-       "label": "",
-       "image": "https://image.msscdn.net/thumbnails/ocmp/contents/content/file_1796865868521_aac73871145c.jpg"
-      }
-     ]
-    }
-   ]
   }
  ],
- "lives": [
-  {
-   "brand": "에스쁘아",
-   "desc": "그레이 그레이프 컬렉션 단독 선공개 최대 50% 할인 + 20% 쿠폰 with 이노마",
-   "date": "라이브 종료",
-   "time": "",
-   "label": "라이브 종료",
-   "image": "https://image.msscdn.net/campaign_service/images/live-commerce/2026/4b2470ee681b43f1819723eb3761c44a.jpg",
-   "link": "https://www.musinsa.com/app/liveshop/views/2058976d2acc"
-  },
-  {
-   "brand": "비헤비어",
-   "desc": "선 시즌오프 최대 30% 할인 + 10% 쿠폰",
-   "date": "라이브 종료",
-   "time": "",
-   "label": "라이브 종료",
-   "image": "https://image.msscdn.net/campaign_service/images/live-commerce/2026/2e1a092f04754915a329de72440b0713.jpg",
-   "link": "https://www.musinsa.com/app/liveshop/views/7220fd6de56d"
-  },
-  {
-   "brand": "이아",
-   "desc": "인기 코트 컬렉션 최대 30% 쿠폰 + 선착순 캐시미어 니트 스카프",
-   "date": "라이브 종료",
-   "time": "",
-   "label": "라이브 종료",
-   "image": "https://image.msscdn.net/campaign_service/images/live-commerce/2026/27ba493dd2064cb395150d09320d6c87.jpg",
-   "link": "https://www.musinsa.com/app/liveshop/views/14d273cacfb2"
-  },
-  {
-   "brand": "코오롱스포츠",
-   "desc": "최대 20% 할인 + 최대 6만원 쿠폰 + 5% 장쿠 +  추가 5% 적립금",
-   "date": "라이브 종료",
-   "time": "",
-   "label": "라이브 종료",
-   "image": "https://image.msscdn.net/campaign_service/images/live-commerce/2026/b4e205c2e0a94f56b576d056b54583fe.jpg",
-   "link": "https://www.musinsa.com/app/liveshop/views/e45a2dd93eb6"
-  },
-  {
-   "brand": "레이브",
-   "desc": "FW 26 시즌오프, 최대 50% 할인+30% 쿠폰",
-   "date": "라이브 종료",
-   "time": "",
-   "label": "라이브 종료",
-   "image": "https://image.msscdn.net/campaign_service/images/live-commerce/2026/00baac4577ab4f98b90ff320b3fcfff4.jpg",
-   "link": "https://www.musinsa.com/app/liveshop/views/8730cb47f76a"
-  },
-  {
-   "brand": "스컬프터",
-   "desc": "최대 50% 할인 + 최대 30% 쿠폰 & 크리스마스 캡슐 컬렉션 발매",
-   "date": "라이브 종료",
-   "time": "",
-   "label": "라이브 종료",
-   "image": "https://image.msscdn.net/campaign_service/images/live-commerce/2026/0f488cd7c17a465dae7a5b86823eecb7.jpg",
-   "link": "https://www.musinsa.com/app/liveshop/views/e7d5b2a7ac9f"
-  },
-  {
-   "brand": "엘무드",
-   "desc": "최대 66% 할인 + 15% 쿠폰 + 장바구니 쿠폰! 굿바이 2026 특집",
-   "date": "라이브 종료",
-   "time": "",
-   "label": "라이브 종료",
-   "image": "https://image.msscdn.net/campaign_service/images/live-commerce/2026/1975f4a66e5b4fa892e9c9694e4cd747.jpg",
-   "link": "https://www.musinsa.com/app/liveshop/views/ad99fa159999"
-  },
-  {
-   "brand": "에스트라",
-   "desc": "홀리데이 한정판 대용량 최대 25% 할인 + 최대 25% 쿠폰 with 땡절스",
-   "date": "라이브 종료",
-   "time": "",
-   "label": "라이브 종료",
-   "image": "https://image.msscdn.net/campaign_service/images/live-commerce/2026/f95367a8c59249138de623a1a8912bca.jpg",
-   "link": "https://www.musinsa.com/app/liveshop/views/7f5e5ce05003"
-  },
-  {
-   "brand": "브룩스 브라더스",
-   "desc": "시즌오프 최대 60% 할인 + 20% 쿠폰",
-   "date": "라이브 종료",
-   "time": "",
-   "label": "라이브 종료",
-   "image": "https://image.msscdn.net/campaign_service/images/live-commerce/2026/d447c0ac9e664fc08ba5b6cc225b2610.jpg",
-   "link": "https://www.musinsa.com/app/liveshop/views/74d09d465ee3"
-  }
- ],
+ "lives": [],
  "benefits": [
   {
    "start": "2026-12-07T11:00:00+09:00",
@@ -199,30 +55,23 @@
   {
    "start": "2026-12-07T11:00:00+09:00",
    "end": "2026-12-28T11:00:00+09:00",
+   "title": "결산 빅세일 전체보기",
+   "sub": "최대 80% 할인 + 30% 쿠폰",
+   "tag": "결산 빅세일 전체보기"
+  },
+  {
+   "start": "2026-12-07T11:00:00+09:00",
+   "end": "2026-12-28T11:00:00+09:00",
    "title": "힛탠다드 990원 이벤트",
    "sub": "무탠다드 첫 구매라면, 누구나 990원에 힛탠다드를",
    "tag": "힛탠다드 990원"
   },
   {
    "start": "2026-12-07T11:00:00+09:00",
-   "end": "2026-12-17T11:00:00+09:00",
-   "title": "시그니처 랭킹 리포트",
-   "sub": "무신사 무진장에서 인기 있었던 시그니처 아이템 한눈에 보기",
-   "tag": "리포트"
-  },
-  {
-   "start": "2026-12-07T11:00:00+09:00",
-   "end": "2026-12-17T11:00:00+09:00",
-   "title": "연말 결산 클리어런스",
-   "sub": "가격은 더 낮게, 할인은 더 크게",
-   "tag": "연말 결산 클리어런스"
-  },
-  {
-   "start": "2026-12-07T11:00:00+09:00",
-   "end": "2026-12-17T11:00:00+09:00",
-   "title": "오픈런 뽑기",
-   "sub": "매일 11시 / 20시, 최대 80% 쿠폰부터 적립금까지",
-   "tag": "오픈런 뽑기"
+   "end": "2026-12-28T11:00:00+09:00",
+   "title": "무배당발 추천 브랜드",
+   "sub": "도착일 보장, 빠른 맞교환까지 되는 무배당발 인기 브랜드",
+   "tag": "무배당발 추천 브랜드"
   },
   {
    "start": "2026-12-07T11:00:00+09:00",
