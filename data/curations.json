@@ -117,17 +117,6 @@
      "link": "https://www.musinsa.com/products/2156295?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=Xlx8GMOdS"
     },
     {
-     "goods_no": "4512999",
-     "brand": "엘무드",
-     "name": "그레이웨일 더블 코트 펠트로 블랙",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20241014/4512999/4512999_17951643371877_500.jpg",
-     "price": 358200,
-     "normal_price": 398000,
-     "discount": 10,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/4512999?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XgyrlePhl"
-    },
-    {
      "goods_no": "7225475",
      "brand": "커스텀어클락",
      "name": "[COCLX오정규] 울 세미 오버핏 하프 코트 블랙 COOSCT027BLACK",
@@ -280,6 +269,17 @@
      "discount": 28,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/2825493?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XvhUOB4yI"
+    },
+    {
+     "goods_no": "4512999",
+     "brand": "엘무드",
+     "name": "그레이웨일 더블 코트 펠트로 블랙",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20241014/4512999/4512999_17951643371877_500.jpg",
+     "price": 358200,
+     "normal_price": 398000,
+     "discount": 10,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/4512999?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XgyrlePhl"
     }
    ]
   },
@@ -772,9 +772,9 @@
      "brand": "편마",
      "name": "Merino Wool 100 Round Neck Knit - (6 Color)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20240922/4450419/4450419_17899138021797_500.jpg",
-     "price": 82800,
+     "price": 131100,
      "normal_price": 138000,
-     "discount": 40,
+     "discount": 5,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/4450419?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=X9yVHxzEJ"
     },
@@ -1592,17 +1592,6 @@
      "link": "https://www.musinsa.com/products/7544361?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XQVIKDJW9"
     },
     {
-     "goods_no": "4512999",
-     "brand": "엘무드",
-     "name": "그레이웨일 더블 코트 펠트로 블랙",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20241014/4512999/4512999_17951643371877_500.jpg",
-     "price": 358200,
-     "normal_price": 398000,
-     "discount": 10,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/4512999?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XgyrlePhl"
-    },
-    {
      "goods_no": "1115974",
      "brand": "인사일런스",
      "name": "캐시미어 더블 롱 코트 BLACK",
@@ -1678,6 +1667,17 @@
      "discount": 20,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/3405537?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XACOC5217"
+    },
+    {
+     "goods_no": "4512999",
+     "brand": "엘무드",
+     "name": "그레이웨일 더블 코트 펠트로 블랙",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20241014/4512999/4512999_17951643371877_500.jpg",
+     "price": 358200,
+     "normal_price": 398000,
+     "discount": 10,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/4512999?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XgyrlePhl"
     },
     {
      "goods_no": "4512998",
@@ -3189,9 +3189,9 @@
      "brand": "편마",
      "name": "Merino Wool 100 Harrington Blouson Jacket - Black",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20240925/4462469/4462469_17899132276432_500.jpg",
-     "price": 196800,
+     "price": 311600,
      "normal_price": 328000,
-     "discount": 40,
+     "discount": 5,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/4462469?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XG9O1wbJw"
     },
@@ -3760,9 +3760,9 @@
      "brand": "편마",
      "name": "Merino Wool 100 Round Neck Knit - (6 Color)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20240922/4450419/4450419_17899138021797_500.jpg",
-     "price": 82800,
+     "price": 131100,
      "normal_price": 138000,
-     "discount": 40,
+     "discount": 5,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/4450419?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=X9yVHxzEJ"
     },
@@ -3771,9 +3771,9 @@
      "brand": "편마",
      "name": "Merino Wool 100 V-Neck Knit (4 Color)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260824/7149111/7149111_17899728194894_500.jpg",
-     "price": 88700,
+     "price": 140600,
      "normal_price": 148000,
-     "discount": 40,
+     "discount": 5,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/7149111?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XOSCB63MZ"
     },
@@ -5441,9 +5441,9 @@
      "brand": "디앤에스알",
      "name": "시그니처 와이드 데님 팬츠 블랙블랙",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20240305/3922964/3922964_17907290886352_500.jpg",
-     "price": 69600,
+     "price": 60900,
      "normal_price": 87000,
-     "discount": 20,
+     "discount": 30,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/3922964?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=Xy2bzGQBr"
     },
@@ -7119,9 +7119,9 @@
      "brand": "편마",
      "name": "Merino Wool 100 V-Neck Knit (4 Color)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260824/7149111/7149111_17899728194894_500.jpg",
-     "price": 88700,
+     "price": 140600,
      "normal_price": 148000,
-     "discount": 40,
+     "discount": 5,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/7149111?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XOSCB63MZ"
     },
@@ -7163,9 +7163,9 @@
      "brand": "편마",
      "name": "Merino Wool 100 Round Neck Knit - (6 Color)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20240922/4450419/4450419_17899138021797_500.jpg",
-     "price": 82800,
+     "price": 131100,
      "normal_price": 138000,
-     "discount": 40,
+     "discount": 5,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/4450419?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=X9yVHxzEJ"
     },
@@ -7270,9 +7270,9 @@
      "brand": "편마",
      "name": "Merino Wool 100 Round Neck Knit - (6 Color)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20240922/4450419/4450419_17899138021797_500.jpg",
-     "price": 82800,
+     "price": 131100,
      "normal_price": 138000,
-     "discount": 40,
+     "discount": 5,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/4450419?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=X9yVHxzEJ"
     },
@@ -7366,9 +7366,9 @@
      "brand": "편마",
      "name": "Merino Wool 100 Round Neck Knit - (6 Color)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20240922/4450419/4450419_17899138021797_500.jpg",
-     "price": 82800,
+     "price": 131100,
      "normal_price": 138000,
-     "discount": 40,
+     "discount": 5,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/4450419?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=X9yVHxzEJ"
     },
@@ -7377,9 +7377,9 @@
      "brand": "편마",
      "name": "Merino Wool 100 Round Neck Tab Cardigan - (4 Color)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250916/5470986/5470986_17899141355622_500.jpg",
-     "price": 88700,
+     "price": 140600,
      "normal_price": 148000,
-     "discount": 40,
+     "discount": 5,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/5470986?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XdFk5F9mi"
     }
@@ -7396,9 +7396,9 @@
      "brand": "편마",
      "name": "Merino Wool 100 Round Neck Knit - (6 Color)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20240922/4450419/4450419_17899138021797_500.jpg",
-     "price": 82800,
+     "price": 131100,
      "normal_price": 138000,
-     "discount": 40,
+     "discount": 5,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/4450419?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=X9yVHxzEJ"
     },
@@ -7407,9 +7407,9 @@
      "brand": "편마",
      "name": "Merino Wool 100 V-Neck Knit (4 Color)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260824/7149111/7149111_17899728194894_500.jpg",
-     "price": 88700,
+     "price": 140600,
      "normal_price": 148000,
-     "discount": 40,
+     "discount": 5,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/7149111?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XOSCB63MZ"
     },
@@ -7418,9 +7418,9 @@
      "brand": "편마",
      "name": "Merino Wool 100 Round Neck Tab Cardigan - (4 Color)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250916/5470986/5470986_17899141355622_500.jpg",
-     "price": 88700,
+     "price": 140600,
      "normal_price": 148000,
-     "discount": 40,
+     "discount": 5,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/5470986?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XdFk5F9mi"
     },
@@ -7921,9 +7921,9 @@
      "brand": "편마",
      "name": "Merino Wool 100 Round Neck Knit - (6 Color)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20240922/4450419/4450419_17899138021797_500.jpg",
-     "price": 82800,
+     "price": 131100,
      "normal_price": 138000,
-     "discount": 40,
+     "discount": 5,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/4450419?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=X9yVHxzEJ"
     },
@@ -8017,9 +8017,9 @@
      "brand": "편마",
      "name": "Merino Wool 100 Round Neck Knit - (6 Color)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20240922/4450419/4450419_17899138021797_500.jpg",
-     "price": 82800,
+     "price": 131100,
      "normal_price": 138000,
-     "discount": 40,
+     "discount": 5,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/4450419?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=X9yVHxzEJ"
     },
@@ -8028,9 +8028,9 @@
      "brand": "편마",
      "name": "Merino Wool 100 V-Neck Knit (4 Color)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260824/7149111/7149111_17899728194894_500.jpg",
-     "price": 88700,
+     "price": 140600,
      "normal_price": 148000,
-     "discount": 40,
+     "discount": 5,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/7149111?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XOSCB63MZ"
     },
@@ -8069,9 +8069,9 @@
      "brand": "편마",
      "name": "Merino Wool 100 Harrington Blouson Jacket - Black",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20240925/4462469/4462469_17899132276432_500.jpg",
-     "price": 196800,
+     "price": 311600,
      "normal_price": 328000,
-     "discount": 40,
+     "discount": 5,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/4462469?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XG9O1wbJw"
     },
@@ -8080,9 +8080,9 @@
      "brand": "편마",
      "name": "Merino Wool 100 Harrington Blouson Jacket - Charcoal",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260824/7149082/7149082_17899741189108_500.jpg",
-     "price": 196800,
+     "price": 311600,
      "normal_price": 328000,
-     "discount": 40,
+     "discount": 5,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/7149082?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XF8DGNP1U"
     },
@@ -8102,9 +8102,9 @@
      "brand": "편마",
      "name": "Merino Wool 100 Round Neck Knit - (6 Color)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20240922/4450419/4450419_17899138021797_500.jpg",
-     "price": 82800,
+     "price": 131100,
      "normal_price": 138000,
-     "discount": 40,
+     "discount": 5,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/4450419?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=X9yVHxzEJ"
     },
@@ -8113,9 +8113,9 @@
      "brand": "편마",
      "name": "Merino Wool 100 V-Neck Knit (4 Color)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260824/7149111/7149111_17899728194894_500.jpg",
-     "price": 88700,
+     "price": 140600,
      "normal_price": 148000,
-     "discount": 40,
+     "discount": 5,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/7149111?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XOSCB63MZ"
     },
@@ -8154,9 +8154,9 @@
      "brand": "편마",
      "name": "Merino Wool 100 Round Neck Knit - (6 Color)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20240922/4450419/4450419_17899138021797_500.jpg",
-     "price": 82800,
+     "price": 131100,
      "normal_price": 138000,
-     "discount": 40,
+     "discount": 5,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/4450419?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=X9yVHxzEJ"
     },
@@ -8165,9 +8165,9 @@
      "brand": "편마",
      "name": "Merino Wool 100 V-Neck Knit (4 Color)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260824/7149111/7149111_17899728194894_500.jpg",
-     "price": 88700,
+     "price": 140600,
      "normal_price": 148000,
-     "discount": 40,
+     "discount": 5,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/7149111?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XOSCB63MZ"
     },
@@ -8176,9 +8176,9 @@
      "brand": "편마",
      "name": "Merino Wool 100 Harrington Blouson Jacket - Black",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20240925/4462469/4462469_17899132276432_500.jpg",
-     "price": 196800,
+     "price": 311600,
      "normal_price": 328000,
-     "discount": 40,
+     "discount": 5,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/4462469?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XG9O1wbJw"
     },
@@ -10660,9 +10660,9 @@
      "brand": "편마",
      "name": "Merino Wool 100 Harrington Blouson Jacket - Black",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20240925/4462469/4462469_17899132276432_500.jpg",
-     "price": 196800,
+     "price": 311600,
      "normal_price": 328000,
-     "discount": 40,
+     "discount": 5,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/4462469?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XG9O1wbJw"
     },
@@ -11892,9 +11892,9 @@
      "brand": "편마",
      "name": "Merino Wool 100 Round Neck Knit - (6 Color)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20240922/4450419/4450419_17899138021797_500.jpg",
-     "price": 82800,
+     "price": 131100,
      "normal_price": 138000,
-     "discount": 40,
+     "discount": 5,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/4450419?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=X9yVHxzEJ"
     },
@@ -12087,9 +12087,9 @@
      "brand": "디앤에스알",
      "name": "노치드 스트라이프 블레이저 브라운",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250807/5300882/5300882_17556521481160_500.jpg",
-     "price": 209600,
+     "price": 157200,
      "normal_price": 262000,
-     "discount": 20,
+     "discount": 40,
      "sold_out": true,
      "link": "https://www.musinsa.com/products/5300882?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=X8FRxDp92"
     }
@@ -14416,17 +14416,6 @@
      "link": "https://www.musinsa.com/products/5316867?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=Xx3Rhq9ZQ"
     },
     {
-     "goods_no": "4512999",
-     "brand": "엘무드",
-     "name": "그레이웨일 더블 코트 펠트로 블랙",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20241014/4512999/4512999_17951643371877_500.jpg",
-     "price": 358200,
-     "normal_price": 398000,
-     "discount": 10,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/4512999?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XgyrlePhl"
-    },
-    {
      "goods_no": "7034036",
      "brand": "엘무드",
      "name": "블라크 하이넥 코트 카키 베이지",
@@ -14480,6 +14469,17 @@
      "discount": 10,
      "sold_out": true,
      "link": "https://www.musinsa.com/products/4512998?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XlqhJPD2D"
+    },
+    {
+     "goods_no": "4512999",
+     "brand": "엘무드",
+     "name": "그레이웨일 더블 코트 펠트로 블랙",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20241014/4512999/4512999_17951643371877_500.jpg",
+     "price": 358200,
+     "normal_price": 398000,
+     "discount": 10,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/4512999?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XgyrlePhl"
     },
     {
      "goods_no": "7390717",
@@ -14942,9 +14942,9 @@
      "brand": "편마",
      "name": "Merino Wool 100 Harrington Blouson Jacket - Black",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20240925/4462469/4462469_17899132276432_500.jpg",
-     "price": 196800,
+     "price": 311600,
      "normal_price": 328000,
-     "discount": 40,
+     "discount": 5,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/4462469?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XG9O1wbJw"
     },
@@ -15193,17 +15193,6 @@
      "link": "https://www.musinsa.com/products/7690386?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XMLO6BLQB"
     },
     {
-     "goods_no": "4512999",
-     "brand": "엘무드",
-     "name": "그레이웨일 더블 코트 펠트로 블랙",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20241014/4512999/4512999_17951643371877_500.jpg",
-     "price": 358200,
-     "normal_price": 398000,
-     "discount": 10,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/4512999?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XgyrlePhl"
-    },
-    {
      "goods_no": "3685327",
      "brand": "엔도어",
      "name": "Fine wool short coat (brown)",
@@ -15312,6 +15301,17 @@
      "discount": 15,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/3685325?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XNf37Ax5l"
+    },
+    {
+     "goods_no": "4512999",
+     "brand": "엘무드",
+     "name": "그레이웨일 더블 코트 펠트로 블랙",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20241014/4512999/4512999_17951643371877_500.jpg",
+     "price": 358200,
+     "normal_price": 398000,
+     "discount": 10,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/4512999?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XgyrlePhl"
     }
    ]
   },
@@ -15444,9 +15444,9 @@
      "brand": "편마",
      "name": "Merino Wool 100 Round Neck Knit - (6 Color)",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20240922/4450419/4450419_17899138021797_500.jpg",
-     "price": 82800,
+     "price": 131100,
      "normal_price": 138000,
-     "discount": 40,
+     "discount": 5,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/4450419?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=X9yVHxzEJ"
     },
