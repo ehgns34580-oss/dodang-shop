@@ -544,9 +544,9 @@
      "brand": "디스커스 애슬레틱",
      "name": "라이트 시어쉘 후디드 푸퍼 자켓 3colors",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260706/6788395/6788395_17926364256747_500.jpg",
-     "price": 94140,
+     "price": 79900,
      "normal_price": 159900,
-     "discount": 41,
+     "discount": 50,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/6788395?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XRACPTGGQ"
     },
@@ -6383,9 +6383,9 @@
      "brand": "포컬트",
      "name": "플루이드 더비슈즈",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260922/7397459/7397459_17900852944853_500.jpg",
-     "price": 74930,
+     "price": 79920,
      "normal_price": 139000,
-     "discount": 46,
+     "discount": 43,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/7397459?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XU8VBPVGL"
     }
@@ -11504,17 +11504,6 @@
    "order": 31,
    "goods": [
     {
-     "goods_no": "5580954",
-     "brand": "코프위",
-     "name": "컨투어 웜 무스탕 자켓 블랙",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20251013/5580954/5580954_17610961584160_500.jpg",
-     "price": 79000,
-     "normal_price": 249000,
-     "discount": 68,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/5580954?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XpgZ8Ju1R"
-    },
-    {
      "goods_no": "5580965",
      "brand": "코프위",
      "name": "컨투어 웜 무스탕 자켓 브라운",
@@ -11546,6 +11535,17 @@
      "discount": 30,
      "sold_out": true,
      "link": "https://www.musinsa.com/products/5546947?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=X6TrV8KGq"
+    },
+    {
+     "goods_no": "5580954",
+     "brand": "코프위",
+     "name": "컨투어 웜 무스탕 자켓 블랙",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20251013/5580954/5580954_17610961584160_500.jpg",
+     "price": 79000,
+     "normal_price": 249000,
+     "discount": 68,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/5580954?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XpgZ8Ju1R"
     },
     {
      "goods_no": "5580986",
