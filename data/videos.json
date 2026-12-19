@@ -9,7 +9,18 @@
   "curation_url": "https://www.musinsa.com/curator/shop/PR7sqA?curationId=01MA7796Q7BSK7AQJ7VF9QZRNH",
   "model_stats": null,
   "looks": [],
-  "chapters": []
+  "chapters": [],
+  "length": 14,
+  "storyboard": {
+   "url": "https://i.ytimg.com/sb/0PhBMQKxGZg/storyboard3_L0/default.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCPzHmdkG&sigh=rs$AOn4CLAt8K0-RVDmbsnitfv9ufqI9eePuQ",
+   "w": 48,
+   "h": 27,
+   "count": 100,
+   "cols": 10,
+   "rows": 10,
+   "interval": 5000
+  },
+  "detail": true
  },
  {
   "id": "Pf6CktHW98A",
