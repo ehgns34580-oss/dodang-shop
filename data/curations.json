@@ -2026,17 +2026,6 @@
      "link": "https://www.musinsa.com/products/709188?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=X9X9EOVLW"
     },
     {
-     "goods_no": "7380902",
-     "brand": "쿠어",
-     "name": "울 더블 브레스티드 피 코트 (블랙)",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260921/7380902/7380902_17899681038081_500.jpg",
-     "price": 315000,
-     "normal_price": 350000,
-     "discount": 10,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/7380902?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XC5DWNCTB"
-    },
-    {
      "goods_no": "7325525",
      "brand": "미세키서울 맨",
      "name": "[임서진×미세키서울 맨] Button collar short pea coat BLACK",
@@ -2156,6 +2145,17 @@
      "discount": 10,
      "sold_out": true,
      "link": "https://www.musinsa.com/products/7390715?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XO8GZLG6T"
+    },
+    {
+     "goods_no": "7380902",
+     "brand": "쿠어",
+     "name": "울 더블 브레스티드 피 코트 (블랙)",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260921/7380902/7380902_17899681038081_500.jpg",
+     "price": 315000,
+     "normal_price": 350000,
+     "discount": 10,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/7380902?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XC5DWNCTB"
     }
    ]
   },
@@ -6288,6 +6288,17 @@
      "link": "https://www.musinsa.com/products/5331557?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XM2D8WBRO"
     },
     {
+     "goods_no": "5334822",
+     "brand": "어그",
+     "name": "[MEN] 타즈먼 II - 더스티드 코코아 / 1174671-DDCC",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250819/5334822/5334822_17574083161603_500.jpg",
+     "price": 198000,
+     "normal_price": 198000,
+     "discount": 0,
+     "sold_out": false,
+     "link": "https://www.musinsa.com/products/5334822?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XLCJC4C9N"
+    },
+    {
      "goods_no": "1128656",
      "brand": "커스텀에이드",
      "name": "루틴 소가죽 코만도 첼시부츠 4.5cm (CR0011BK)",
@@ -6462,17 +6473,6 @@
      "discount": 0,
      "sold_out": true,
      "link": "https://www.musinsa.com/products/5331556?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XDA4EG07Y"
-    },
-    {
-     "goods_no": "5334822",
-     "brand": "어그",
-     "name": "[MEN] 타즈먼 II - 더스티드 코코아 / 1174671-DDCC",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250819/5334822/5334822_17574083161603_500.jpg",
-     "price": 198000,
-     "normal_price": 198000,
-     "discount": 0,
-     "sold_out": true,
-     "link": "https://www.musinsa.com/products/5334822?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XLCJC4C9N"
     },
     {
      "goods_no": "7325399",
