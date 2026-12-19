@@ -1226,5 +1226,10 @@
   "mask_ratio": 0.03,
   "clean_v": 2,
   "texts": 1
+ },
+ "0PhBMQKxGZg": {
+  "frame": "oar3",
+  "image": "https://i.ytimg.com/vi/0PhBMQKxGZg/oar3.jpg",
+  "score": 0.529
  }
 }
