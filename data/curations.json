@@ -1147,17 +1147,6 @@
      "link": "https://www.musinsa.com/products/4499477?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XT9jmmmQV"
     },
     {
-     "goods_no": "5515748",
-     "brand": "쿠어",
-     "name": "캐시미어 블렌드 발마칸 코트 (다크소일그레이)",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250923/5515748/5515748_17586129600858_500.png",
-     "price": 369900,
-     "normal_price": 411000,
-     "discount": 10,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/5515748?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XOVlAr626"
-    },
-    {
      "goods_no": "5489923",
      "brand": "마인드브릿지",
      "name": "[오정규 PICK] 두굿_[COUTURE]캐시미어 오버핏 발마칸 롱 코트 - 4color",
@@ -1222,6 +1211,17 @@
      "discount": 28,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/2818896?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XPKOM39ih"
+    },
+    {
+     "goods_no": "5515748",
+     "brand": "쿠어",
+     "name": "캐시미어 블렌드 발마칸 코트 (다크소일그레이)",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250923/5515748/5515748_17586129600858_500.png",
+     "price": 369900,
+     "normal_price": 411000,
+     "discount": 10,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/5515748?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XOVlAr626"
     }
    ]
   },
@@ -7038,17 +7038,6 @@
      "link": "https://www.musinsa.com/products/5944260?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XsWtzEemA"
     },
     {
-     "goods_no": "5437441",
-     "brand": "어그",
-     "name": "[MEN] 클래식 울트라 미니 - 블랙 / 1137391-BLK",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250910/5437441/5437441_17604244418098_500.jpg",
-     "price": 258000,
-     "normal_price": 258000,
-     "discount": 0,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/5437441?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=X9R6JVPAE"
-    },
-    {
      "goods_no": "4483649",
      "brand": "로맨틱무브",
      "name": "보위 윈터 슈즈 R24U001 (체스넛 스웨이드)",
@@ -7080,6 +7069,17 @@
      "discount": 36,
      "sold_out": true,
      "link": "https://www.musinsa.com/products/5753157?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XK9NLVR3Q"
+    },
+    {
+     "goods_no": "5437441",
+     "brand": "어그",
+     "name": "[MEN] 클래식 울트라 미니 - 블랙 / 1137391-BLK",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250910/5437441/5437441_17604244418098_500.jpg",
+     "price": 258000,
+     "normal_price": 258000,
+     "discount": 0,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/5437441?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=X9R6JVPAE"
     }
    ]
   },
@@ -7480,6 +7480,17 @@
      "link": "https://www.musinsa.com/products/5717317?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XsBmMXixB"
     },
     {
+     "goods_no": "7624342",
+     "brand": "노스페이스",
+     "name": "NS85S31A 눕시 뮬 BLACK",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20261027/7624342/7624342_17942756946801_500.jpg",
+     "price": 67640,
+     "normal_price": 89000,
+     "discount": 24,
+     "sold_out": false,
+     "link": "https://www.musinsa.com/products/7624342?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=X7P1IH0CQ"
+    },
+    {
      "goods_no": "2098325",
      "brand": "드로우핏",
      "name": "[서강준 PICK] 프리미어 퓨어 캐시미어 발마칸 코트 [BLACK]",
@@ -7720,17 +7731,6 @@
      "discount": 36,
      "sold_out": true,
      "link": "https://www.musinsa.com/products/5753157?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XK9NLVR3Q"
-    },
-    {
-     "goods_no": "7624342",
-     "brand": "노스페이스",
-     "name": "NS85S31A 눕시 뮬 BLACK",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20261027/7624342/7624342_17942756946801_500.jpg",
-     "price": 67640,
-     "normal_price": 89000,
-     "discount": 24,
-     "sold_out": true,
-     "link": "https://www.musinsa.com/products/7624342?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=X7P1IH0CQ"
     }
    ]
   },
