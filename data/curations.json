@@ -2935,17 +2935,6 @@
    "order": 86,
    "goods": [
     {
-     "goods_no": "5433463",
-     "brand": "노이어",
-     "name": "벨벳 웨스턴 크롭 블루종 (네이비)",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250910/5433463/5433463_17574633524052_500.jpg",
-     "price": 154350,
-     "normal_price": 245000,
-     "discount": 37,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/5433463?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XOexE9PiJ"
-    },
-    {
      "goods_no": "7104737",
      "brand": "쿠어",
      "name": "미드 웨일 코듀로이 집업 자켓 (워시드블랙)",
@@ -3010,6 +2999,17 @@
      "discount": 33,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/7034713?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XS7O24QA4"
+    },
+    {
+     "goods_no": "5433463",
+     "brand": "노이어",
+     "name": "벨벳 웨스턴 크롭 블루종 (네이비)",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250910/5433463/5433463_17574633524052_500.jpg",
+     "price": 154350,
+     "normal_price": 245000,
+     "discount": 37,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/5433463?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XOexE9PiJ"
     },
     {
      "goods_no": "4371273",
@@ -10491,17 +10491,6 @@
    "order": 38,
    "goods": [
     {
-     "goods_no": "5433463",
-     "brand": "노이어",
-     "name": "벨벳 웨스턴 크롭 블루종 (네이비)",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250910/5433463/5433463_17574633524052_500.jpg",
-     "price": 154350,
-     "normal_price": 245000,
-     "discount": 37,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/5433463?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XOexE9PiJ"
-    },
-    {
      "goods_no": "4462469",
      "brand": "편마",
      "name": "Merino Wool 100 Harrington Blouson Jacket - Black",
@@ -10566,6 +10555,17 @@
      "discount": 50,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/5472466?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=Xvis1MTi8"
+    },
+    {
+     "goods_no": "5433463",
+     "brand": "노이어",
+     "name": "벨벳 웨스턴 크롭 블루종 (네이비)",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250910/5433463/5433463_17574633524052_500.jpg",
+     "price": 154350,
+     "normal_price": 245000,
+     "discount": 37,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/5433463?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XOexE9PiJ"
     },
     {
      "goods_no": "3760038",
@@ -15477,15 +15477,15 @@
    "link": "https://www.musinsa.com/products/3690591?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_popular_goodslink&source=XWXR7GLP6"
   },
   {
-   "goods_no": "4750069",
-   "brand": "워크온바디오프",
-   "name": "[패션플래닛PICK] [사계절/기모] 레베 세미 와이드 원턱 슬랙스 (3color)",
-   "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250203/4750069/4750069_17895471637496_500.jpg",
-   "price": 40200,
+   "goods_no": "2156295",
+   "brand": "키뮤어",
+   "name": "[Drape Wool] 캐시미어블렌드 세미오버핏 발마칸 코트_블랙",
+   "image": "https://image.msscdn.net/thumbnails/images/goods_img/20210930/2156295/2156295_17925587282937_500.jpg",
+   "price": 177660,
    "normal_price": 0,
-   "discount": 40,
+   "discount": 46,
    "sold_out": false,
-   "link": "https://www.musinsa.com/products/4750069?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_popular_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XRUcQhGnM"
+   "link": "https://www.musinsa.com/products/2156295?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_popular_goodslink&source=XJFQVNUQ4"
   }
  ]
 }
