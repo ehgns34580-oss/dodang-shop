@@ -1449,17 +1449,6 @@
      "link": "https://www.musinsa.com/products/7544361?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XQVIKDJW9"
     },
     {
-     "goods_no": "4512999",
-     "brand": "엘무드",
-     "name": "그레이웨일 더블 코트 펠트로 블랙",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20241014/4512999/4512999_17951643371877_500.jpg",
-     "price": 358200,
-     "normal_price": 398000,
-     "discount": 10,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/4512999?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XgyrlePhl"
-    },
-    {
      "goods_no": "1115974",
      "brand": "인사일런스",
      "name": "캐시미어 더블 롱 코트 BLACK",
@@ -1535,6 +1524,17 @@
      "discount": 20,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/3405537?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XACOC5217"
+    },
+    {
+     "goods_no": "4512999",
+     "brand": "엘무드",
+     "name": "그레이웨일 더블 코트 펠트로 블랙",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20241014/4512999/4512999_17951643371877_500.jpg",
+     "price": 358200,
+     "normal_price": 398000,
+     "discount": 10,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/4512999?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XgyrlePhl"
     },
     {
      "goods_no": "4512998",
@@ -2037,17 +2037,6 @@
      "link": "https://www.musinsa.com/products/709188?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=X9X9EOVLW"
     },
     {
-     "goods_no": "7380902",
-     "brand": "쿠어",
-     "name": "울 더블 브레스티드 피 코트 (블랙)",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260921/7380902/7380902_17899681038081_500.jpg",
-     "price": 315000,
-     "normal_price": 350000,
-     "discount": 10,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/7380902?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XC5DWNCTB"
-    },
-    {
      "goods_no": "7325525",
      "brand": "미세키서울 맨",
      "name": "[임서진×미세키서울 맨] Button collar short pea coat BLACK",
@@ -2167,6 +2156,17 @@
      "discount": 10,
      "sold_out": true,
      "link": "https://www.musinsa.com/products/7390715?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XO8GZLG6T"
+    },
+    {
+     "goods_no": "7380902",
+     "brand": "쿠어",
+     "name": "울 더블 브레스티드 피 코트 (블랙)",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260921/7380902/7380902_17899681038081_500.jpg",
+     "price": 315000,
+     "normal_price": 350000,
+     "discount": 10,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/7380902?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XC5DWNCTB"
     }
    ]
   },
@@ -3749,9 +3749,9 @@
      "brand": "무신사 스탠다드",
      "name": "[이도현 PICK][스토커즈 컬래버] [빅토리아 울] 미니멀 리브드 크루 넥 니트 [블랙]",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250701/5215594/5215594_17872900004453_500.jpg",
-     "price": 33990,
+     "price": 39990,
      "normal_price": 59900,
-     "discount": 43,
+     "discount": 33,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/5215594?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XIMV7L2LN"
     },
@@ -3760,9 +3760,9 @@
      "brand": "무신사 스탠다드",
      "name": "[스토커즈 컬래버] [빅토리아 울] 미니멀 리브드 크루 넥 니트 [미디엄 그레이]",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250701/5215596/5215596_17872898481715_500.jpg",
-     "price": 33990,
+     "price": 45990,
      "normal_price": 59900,
-     "discount": 43,
+     "discount": 23,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/5215596?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XYGX7IVUX"
     },
@@ -3867,9 +3867,9 @@
      "brand": "무신사 스탠다드",
      "name": "[스토커즈 컬래버] [빅토리아 울] 미니멀 리브드 헨리 넥 니트 [토프]",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250701/5215616/5215616_17592159971828_500.jpg",
-     "price": 38990,
+     "price": 45990,
      "normal_price": 69900,
-     "discount": 44,
+     "discount": 34,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/5215616?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XBSZQAB6S"
     },
@@ -4169,9 +4169,9 @@
      "brand": "밀로 아카이브",
      "name": "크롭 무브 가디건 [인디고 블루]",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250909/5424776/5424776_17573868171938_500.jpg",
-     "price": 64800,
+     "price": 82080,
      "normal_price": 108000,
-     "discount": 40,
+     "discount": 24,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/5424776?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XpuieY7RQ"
     },
@@ -4191,9 +4191,9 @@
      "brand": "밀로 아카이브",
      "name": "크롭 무브 가디건 [차콜]",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20240909/4419822/4419822_17259530199997_500.jpg",
-     "price": 64800,
+     "price": 74310,
      "normal_price": 108000,
-     "discount": 40,
+     "discount": 31,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/4419822?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XTZBlwTxy"
     },
@@ -4213,9 +4213,9 @@
      "brand": "밀로 아카이브",
      "name": "크롭 무브 가디건 [네이비]",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20240909/4419823/4419823_17259531168323_500.jpg",
-     "price": 64800,
+     "price": 74310,
      "normal_price": 108000,
-     "discount": 40,
+     "discount": 31,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/4419823?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XmEFwLYnV"
     },
@@ -4224,9 +4224,9 @@
      "brand": "밀로 아카이브",
      "name": "크롭 무브 가디건 [멜란지 그레이]",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250909/5424778/5424778_17573868531076_500.jpg",
-     "price": 64800,
+     "price": 74310,
      "normal_price": 108000,
-     "discount": 40,
+     "discount": 31,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/5424778?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XsaEhgvf0"
     },
@@ -4246,9 +4246,9 @@
      "brand": "밀로 아카이브",
      "name": "크롭 무브 가디건 [블랙]",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20240322/3981315/3981315_17110720298305_500.jpg",
-     "price": 64800,
+     "price": 74310,
      "normal_price": 108000,
-     "discount": 40,
+     "discount": 31,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/3981315?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XiNAiFeUA"
     },
@@ -9787,9 +9787,9 @@
      "brand": "밀로 아카이브",
      "name": "메이 A-2 레더 블루종 [블랙]",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260202/5970864/5970864_17702098542574_500.jpg",
-     "price": 142800,
+     "price": 190400,
      "normal_price": 238000,
-     "discount": 40,
+     "discount": 20,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/5970864?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XiRpCH9RI"
     },
@@ -10240,9 +10240,9 @@
      "brand": "밀로 아카이브",
      "name": "빈티지 코튼 카페 레이서 자켓 [워시드 카키]",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260116/5902534/5902534_17695637436237_500.jpg",
-     "price": 110600,
+     "price": 126400,
      "normal_price": 158000,
-     "discount": 30,
+     "discount": 20,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/5902534?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XYi6t8BSI"
     },
@@ -10251,9 +10251,9 @@
      "brand": "밀로 아카이브",
      "name": "메이 A-2 레더 블루종 [블랙]",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260202/5970864/5970864_17702098542574_500.jpg",
-     "price": 142800,
+     "price": 190400,
      "normal_price": 238000,
-     "discount": 40,
+     "discount": 20,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/5970864?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XiRpCH9RI"
     },
@@ -10550,9 +10550,9 @@
      "brand": "밀로 아카이브",
      "name": "빈티지 코튼 카페 레이서 자켓 [워시드 카키]",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260116/5902534/5902534_17695637436237_500.jpg",
-     "price": 110600,
+     "price": 126400,
      "normal_price": 158000,
-     "discount": 30,
+     "discount": 20,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/5902534?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XYi6t8BSI"
     },
@@ -11011,9 +11011,9 @@
      "brand": "밀로 아카이브",
      "name": "빈티지 코튼 카페 레이서 자켓 [워시드 카키]",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260116/5902534/5902534_17695637436237_500.jpg",
-     "price": 110600,
+     "price": 126400,
      "normal_price": 158000,
-     "discount": 30,
+     "discount": 20,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/5902534?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XYi6t8BSI"
     },
@@ -11217,7 +11217,7 @@
      "brand": "밀로 아카이브",
      "name": "데님 로우 셔링백 [페이드 블랙]",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250909/5425195/5425195_17785499957890_500.jpg",
-     "price": 89600,
+     "price": 90120,
      "normal_price": 128000,
      "discount": 30,
      "sold_out": false,
@@ -11258,9 +11258,9 @@
      "brand": "밀로 아카이브",
      "name": "빈티지 코튼 카페 레이서 자켓 [워시드 카키]",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260116/5902534/5902534_17695637436237_500.jpg",
-     "price": 110600,
+     "price": 126400,
      "normal_price": 158000,
-     "discount": 30,
+     "discount": 20,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/5902534?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XYi6t8BSI"
     },
@@ -11952,9 +11952,9 @@
      "brand": "밀로 아카이브",
      "name": "크롭 무브 가디건 [블루 그레이]",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20240219/3881573/3881573_17084243533327_500.jpg",
-     "price": 64800,
+     "price": 74310,
      "normal_price": 108000,
-     "discount": 40,
+     "discount": 31,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/3881573?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XrVXbGyU0"
     },
@@ -11996,9 +11996,9 @@
      "brand": "밀로 아카이브",
      "name": "크롭 무브 가디건 [인디고 블루]",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20250909/5424776/5424776_17573868171938_500.jpg",
-     "price": 64800,
+     "price": 82080,
      "normal_price": 108000,
-     "discount": 40,
+     "discount": 24,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/5424776?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XpuieY7RQ"
     },
@@ -12007,9 +12007,9 @@
      "brand": "밀로 아카이브",
      "name": "크롭 무브 가디건 [차콜]",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20240909/4419822/4419822_17259530199997_500.jpg",
-     "price": 64800,
+     "price": 74310,
      "normal_price": 108000,
-     "discount": 40,
+     "discount": 31,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/4419822?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XTZBlwTxy"
     },
@@ -12018,9 +12018,9 @@
      "brand": "밀로 아카이브",
      "name": "크롭 무브 가디건 [블랙]",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20240322/3981315/3981315_17110720298305_500.jpg",
-     "price": 64800,
+     "price": 74310,
      "normal_price": 108000,
-     "discount": 40,
+     "discount": 31,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/3981315?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XiNAiFeUA"
     },
@@ -12040,9 +12040,9 @@
      "brand": "밀로 아카이브",
      "name": "크롭 무브 가디건 [네이비]",
      "image": "https://image.msscdn.net/thumbnails/images/goods_img/20240909/4419823/4419823_17259531168323_500.jpg",
-     "price": 64800,
+     "price": 74310,
      "normal_price": 108000,
-     "discount": 40,
+     "discount": 31,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/4419823?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XmEFwLYnV"
     },
@@ -14053,17 +14053,6 @@
      "link": "https://www.musinsa.com/products/7300275?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XT7CIR8YX"
     },
     {
-     "goods_no": "7311008",
-     "brand": "엔도어",
-     "name": "Sterling Double Long Coat (Gray Bokashi)",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260911/7311008/7311008_17895510567248_500.jpg",
-     "price": 288000,
-     "normal_price": 360000,
-     "discount": 20,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/7311008?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XWC32N9VV"
-    },
-    {
      "goods_no": "7310961",
      "brand": "엔도어",
      "name": "Sterling Double Long Coat (Black)",
@@ -14196,17 +14185,6 @@
      "link": "https://www.musinsa.com/products/5316867?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=Xx3Rhq9ZQ"
     },
     {
-     "goods_no": "4512999",
-     "brand": "엘무드",
-     "name": "그레이웨일 더블 코트 펠트로 블랙",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20241014/4512999/4512999_17951643371877_500.jpg",
-     "price": 358200,
-     "normal_price": 398000,
-     "discount": 10,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/4512999?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XgyrlePhl"
-    },
-    {
      "goods_no": "7034036",
      "brand": "엘무드",
      "name": "블라크 하이넥 코트 카키 베이지",
@@ -14251,6 +14229,17 @@
      "link": "https://www.musinsa.com/products/7299337?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XF13VJORY"
     },
     {
+     "goods_no": "7311008",
+     "brand": "엔도어",
+     "name": "Sterling Double Long Coat (Gray Bokashi)",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260911/7311008/7311008_17895510567248_500.jpg",
+     "price": 288000,
+     "normal_price": 360000,
+     "discount": 20,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/7311008?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XWC32N9VV"
+    },
+    {
      "goods_no": "7400097",
      "brand": "티엔지티",
      "name": "Cashmere Blended Half Coat (Dark Grey) TNCO6F104CG",
@@ -14271,6 +14260,17 @@
      "discount": 10,
      "sold_out": true,
      "link": "https://www.musinsa.com/products/4512998?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XlqhJPD2D"
+    },
+    {
+     "goods_no": "4512999",
+     "brand": "엘무드",
+     "name": "그레이웨일 더블 코트 펠트로 블랙",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20241014/4512999/4512999_17951643371877_500.jpg",
+     "price": 358200,
+     "normal_price": 398000,
+     "discount": 10,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/4512999?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XgyrlePhl"
     },
     {
      "goods_no": "7390717",
@@ -14984,17 +14984,6 @@
      "link": "https://www.musinsa.com/products/7690386?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XMLO6BLQB"
     },
     {
-     "goods_no": "4512999",
-     "brand": "엘무드",
-     "name": "그레이웨일 더블 코트 펠트로 블랙",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20241014/4512999/4512999_17951643371877_500.jpg",
-     "price": 358200,
-     "normal_price": 398000,
-     "discount": 10,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/4512999?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XgyrlePhl"
-    },
-    {
      "goods_no": "3685327",
      "brand": "엔도어",
      "name": "Fine wool short coat (brown)",
@@ -15072,17 +15061,6 @@
      "link": "https://www.musinsa.com/products/2156295?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=Xlx8GMOdS"
     },
     {
-     "goods_no": "7311008",
-     "brand": "엔도어",
-     "name": "Sterling Double Long Coat (Gray Bokashi)",
-     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260911/7311008/7311008_17895510567248_500.jpg",
-     "price": 288000,
-     "normal_price": 360000,
-     "discount": 20,
-     "sold_out": false,
-     "link": "https://www.musinsa.com/products/7311008?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XWC32N9VV"
-    },
-    {
      "goods_no": "3685325",
      "brand": "엔도어",
      "name": "Fine wool short coat (black)",
@@ -15092,6 +15070,28 @@
      "discount": 33,
      "sold_out": false,
      "link": "https://www.musinsa.com/products/3685325?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XNf37Ax5l"
+    },
+    {
+     "goods_no": "4512999",
+     "brand": "엘무드",
+     "name": "그레이웨일 더블 코트 펠트로 블랙",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20241014/4512999/4512999_17951643371877_500.jpg",
+     "price": 358200,
+     "normal_price": 398000,
+     "discount": 10,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/4512999?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&source=XgyrlePhl"
+    },
+    {
+     "goods_no": "7311008",
+     "brand": "엔도어",
+     "name": "Sterling Double Long Coat (Gray Bokashi)",
+     "image": "https://image.msscdn.net/thumbnails/images/goods_img/20260911/7311008/7311008_17895510567248_500.jpg",
+     "price": 288000,
+     "normal_price": 360000,
+     "discount": 20,
+     "sold_out": true,
+     "link": "https://www.musinsa.com/products/7311008?utm_term=01JFNYQ7N0FDQ7RMX9C0Y6SRWP&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XWC32N9VV"
     },
     {
      "goods_no": "5753157",
