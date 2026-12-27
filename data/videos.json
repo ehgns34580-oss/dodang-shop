@@ -32,7 +32,18 @@
   "curation_url": null,
   "model_stats": null,
   "looks": [],
-  "chapters": []
+  "chapters": [],
+  "length": 18,
+  "storyboard": {
+   "url": "https://i.ytimg.com/sb/mPdbKRC1eZM/storyboard3_L3/M$M.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCL20udkG&sigh=rs$AOn4CLCq55gTyINpbPNNDhDk3elY1CDhGw",
+   "w": 101,
+   "h": 180,
+   "count": 19,
+   "cols": 3,
+   "rows": 3,
+   "interval": 1000
+  },
+  "detail": true
  },
  {
   "id": "xEhH9NxH3_g",
